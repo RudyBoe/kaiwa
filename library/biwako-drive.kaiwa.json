@@ -1,0 +1,233 @@
+{
+ "format": "kaiwa/1",
+ "id": "biwako-drive",
+ "kind": "dialogue",
+ "page_title": "Biwako Doraibu Kaiwa",
+ "eyebrow": "Kaiwa · N4 · 琵琶湖の車の中で",
+ "title": "今にも雨が降りそうです",
+ "subtitle": "Driving up the west shore of Lake Biwa to Shirahige Shrine",
+ "scene": "Late morning on Route 161 along the west shore of Lake Biwa. The traveller drives the rental car north towards Shirahige Shrine; a friend sits beside them looking at the sky.",
+ "level": {
+  "jlpt": "N4",
+  "minna_max": 43,
+  "focus": [
+   39,
+   43
+  ]
+ },
+ "meta": "Minna L1–43, focus L39–43. Beyond L43: none.",
+ "tags": [
+  "shiga",
+  "transport",
+  "sightseeing"
+ ],
+ "created": "2026-12-20",
+ "roles": [
+  {
+   "id": "A",
+   "ja": "運転する人",
+   "en": "Driver"
+  },
+  {
+   "id": "B",
+   "ja": "友だち",
+   "en": "Friend"
+  }
+ ],
+ "lines": [
+  {
+   "who": "B",
+   "ja": "わあ、大きい湖ですね。向こうの山まで見えますよ。",
+   "kana": "わあ、おおきいみずうみですね。むこうのやままでみえますよ。",
+   "en": "Wow, what a big lake. You can see the mountains on the other side.",
+   "kw": "大きい湖・向こうの山・見えます"
+  },
+  {
+   "who": "A",
+   "ja": "琵琶湖は日本でいちばん大きい湖です。滋賀県の六分の一ぐらいが湖なんですよ。",
+   "kana": "びわこはにほんでいちばんおおきいみずうみです。しがけんのろくぶんのいちぐらいがみずうみなんですよ。",
+   "en": "Lake Biwa is Japan's biggest lake. About a sixth of Shiga prefecture is lake.",
+   "kw": "日本でいちばん大きい・六分の一"
+  },
+  {
+   "who": "B",
+   "ja": "へえ。今日は白鬚神社まで行くんですよね。",
+   "kana": "へえ。きょうはしらひげじんじゃまでいくんですよね。",
+   "en": "Really. We're going as far as Shirahige Shrine today, right?",
+   "kw": "白鬚神社まで・行くんですよね"
+  },
+  {
+   "who": "A",
+   "ja": "ええ。湖の中に赤い鳥居が立っているんです。きれいな写真が撮れそうです。",
+   "kana": "ええ。みずうみのなかにあかいとりいがたっているんです。きれいなしゃしんがとれそうです。",
+   "en": "Yes. There's a red torii gate standing in the lake. I think we'll get some lovely photos.",
+   "kw": "湖の中・赤い鳥居・撮れそう"
+  },
+  {
+   "who": "B",
+   "ja": "でも、あの山の上の黒い雲を見てください。今にも雨が降りそうですよ。",
+   "kana": "でも、あのやまのうえのくろいくもをみてください。いまにもあめがふりそうですよ。",
+   "en": "But look at the black clouds over that mountain. It looks like it could rain any minute.",
+   "kw": "黒い雲・今にも・降りそう"
+  },
+  {
+   "who": "A",
+   "ja": "本当だ。それに、ガソリンもなくなりそうです。",
+   "kana": "ほんとうだ。それに、ガソリンもなくなりそうです。",
+   "en": "You're right. And we're about to run out of petrol, too.",
+   "kw": "それに・ガソリン・なくなりそう"
+  },
+  {
+   "who": "B",
+   "ja": "あ、あそこにガソリンスタンドがありますよ。入りましょう。",
+   "kana": "あ、あそこにガソリンスタンドがありますよ。はいりましょう。",
+   "en": "Oh, there's a petrol station over there. Let's pull in.",
+   "kw": "ガソリンスタンド・入りましょう"
+  },
+  {
+   "who": "A",
+   "ja": "満タンにしてもらう間に、ちょっとトイレに行ってきます。",
+   "kana": "まんタンにしてもらうあいだに、ちょっとトイレにいってきます。",
+   "en": "While they fill it up, I'll just pop to the toilet.",
+   "kw": "満タンにしてもらう間に・トイレに行ってきます"
+  },
+  {
+   "who": "B",
+   "ja": "じゃ、私は隣のコンビニで飲み物を買ってきます。何がいいですか。",
+   "kana": "じゃ、わたしはとなりのコンビニでのみものをかってきます。なにがいいですか。",
+   "en": "Then I'll go and get drinks at the convenience store next door. What would you like?",
+   "kw": "コンビニ・飲み物を買ってきます・何がいい"
+  },
+  {
+   "who": "A",
+   "ja": "温かいお茶をお願いします。おいしそうなおにぎりがあったら、それも。",
+   "kana": "あたたかいおちゃをおねがいします。おいしそうなおにぎりがあったら、それも。",
+   "en": "Hot tea, please. And if there are any tasty-looking rice balls, those too.",
+   "kw": "温かいお茶・おいしそうなおにぎり・あったら"
+  },
+  {
+   "who": "B",
+   "ja": "はい、お茶です。このおにぎり、大きくておいしそうだったので、二つ買ってきました。",
+   "kana": "はい、おちゃです。このおにぎり、おおきくておいしそうだったので、ふたつかってきました。",
+   "en": "Here's your tea. These rice balls were big and looked good, so I got two.",
+   "kw": "お茶・おいしそうだったので・二つ買ってきました"
+  },
+  {
+   "who": "A",
+   "ja": "ありがとう。……あ、やっぱり雨ですね。白鬚神社まで行けるかどうか、わかりませんね。",
+   "kana": "ありがとう。……あ、やっぱりあめですね。しらひげじんじゃまでいけるかどうか、わかりませんね。",
+   "en": "Thanks. …Oh, it's raining after all. I'm not sure whether we can make it to Shirahige Shrine.",
+   "kw": "やっぱり雨・行けるかどうか・わかりません"
+  },
+  {
+   "who": "B",
+   "ja": "雨の中を歩くのは大変そうですね。でも、西の空は明るいので、すぐやみそうですよ。",
+   "kana": "あめのなかをあるくのはたいへんそうですね。でも、にしのそらはあかるいので、すぐやみそうですよ。",
+   "en": "Walking in the rain looks hard work. But the western sky is bright, so it looks like it'll stop soon.",
+   "kw": "大変そう・西の空は明るいので・やみそう"
+  },
+  {
+   "who": "A",
+   "ja": "じゃ、ゆっくり行きましょう。雨の日は道が危ないですから。",
+   "kana": "じゃ、ゆっくりいきましょう。あめのひはみちがあぶないですから。",
+   "en": "Then let's take it slowly. The roads are dangerous on rainy days.",
+   "kw": "ゆっくり行きましょう・雨の日・危ない"
+  },
+  {
+   "who": "B",
+   "ja": "……着きましたね。あ、雨がやみました！",
+   "kana": "……つきましたね。あ、あめがやみました！",
+   "en": "…We're here. Oh, the rain has stopped!",
+   "kw": "着きました・雨がやみました"
+  },
+  {
+   "who": "A",
+   "ja": "よかった。鳥居が本当に湖の中に立っていますね。",
+   "kana": "よかった。とりいがほんとうにみずうみのなかにたっていますね。",
+   "en": "Great. The torii really is standing in the lake.",
+   "kw": "鳥居・本当に湖の中に"
+  },
+  {
+   "who": "B",
+   "ja": "すごい！湖の近くまで行って、写真を撮ってきます！",
+   "kana": "すごい！みずうみのちかくまでいって、しゃしんをとってきます！",
+   "en": "Amazing! I'll go down to the lake and take some photos!",
+   "kw": "湖の近くまで・写真を撮ってきます"
+  },
+  {
+   "who": "A",
+   "ja": "待ってください。この国道は車が多いので、渡らないでください。神社の中に、写真を撮るのにいい場所がありますよ。",
+   "kana": "まってください。このこくどうはくるまがおおいので、わたらないでください。じんじゃのなかに、しゃしんをとるのにいいばしょがありますよ。",
+   "en": "Wait. This main road is busy, so please don't cross it. There's a good spot for photos inside the shrine.",
+   "kw": "車が多いので・渡らないで・写真を撮るのにいい場所"
+  },
+  {
+   "who": "B",
+   "ja": "そうですね。危ないですね。……わあ、雲の間から日が出ました。きれい！",
+   "kana": "そうですね。あぶないですね。……わあ、くものあいだからひがでました。きれい！",
+   "en": "You're right, it's dangerous. …Wow, the sun's come out between the clouds. Beautiful!",
+   "kw": "危ない・雲の間から・日が出ました"
+  },
+  {
+   "who": "A",
+   "ja": "来てよかったですね。お参りしてから、帰りに琵琶湖大橋を渡りましょう。",
+   "kana": "きてよかったですね。おまいりしてから、かえりにびわこおおはしをわたりましょう。",
+   "en": "I'm glad we came. After we've paid our respects, let's cross the Lake Biwa Bridge on the way back.",
+   "kw": "来てよかった・お参りしてから・琵琶湖大橋"
+  },
+  {
+   "who": "B",
+   "ja": "いいですね。橋から見る夕日もきれいそうですね。",
+   "kana": "いいですね。はしからみるゆうひもきれいそうですね。",
+   "en": "Good idea. The sunset from the bridge looks like it'll be lovely too.",
+   "kw": "橋から見る夕日・きれいそう"
+  }
+ ],
+ "curveballs": [
+  {
+   "by": "B",
+   "en": "After line 07: offer to ask the staff how long it takes.",
+   "ja": "お店の人に、白鬚神社までどのぐらいかかるか、聞いてきましょうか。",
+   "kana": "おみせのひとに、しらひげじんじゃまでどのぐらいかかるか、きいてきましょうか。",
+   "reply_ja": "お願いします。道が混んでいるかどうかも聞いてください。",
+   "reply_kana": "おねがいします。みちがこんでいるかどうかもきいてください。",
+   "reply_en": "Yes, please. Ask whether the road is busy, too."
+  },
+  {
+   "by": "A",
+   "en": "After line 13: suggest waiting in a café until the rain stops.",
+   "ja": "雨がやむまで、近くの喫茶店で待ちませんか。",
+   "kana": "あめがやむまで、ちかくのきっさてんでまちませんか。",
+   "reply_ja": "いいですね。温かいコーヒーが飲みたいです。",
+   "reply_kana": "いいですね。あたたかいコーヒーがのみたいです。",
+   "reply_en": "Good idea. I'd love a hot coffee."
+  },
+  {
+   "by": "B",
+   "en": "After line 19: your friend's phone battery is nearly dead.",
+   "ja": "あ、携帯の電池が切れそうです。あなたのカメラで撮ってもらえませんか。",
+   "kana": "あ、けいたいのでんちがきれそうです。あなたのカメラでとってもらえませんか。",
+   "reply_ja": "いいですよ。じゃ、神社の前に立ってください。",
+   "reply_kana": "いいですよ。じゃ、じんじゃのまえにたってください。",
+   "reply_en": "Sure. Then stand in front of the shrine."
+  }
+ ],
+ "notes": [
+  {
+   "label": "Background:",
+   "text": "Lake Biwa (琵琶湖) is Japan's largest lake and covers roughly a sixth of Shiga prefecture. Shirahige Shrine (白鬚神社) in Takashima, on the west shore, is known for its vermilion torii standing in the water. Route 161 runs between the shrine and the lake and traffic is fast; visitors are asked not to cross the road to the shore, and there is a viewing spot by the shrine. The Lake Biwa Bridge (琵琶湖大橋) links the west and east shores further south, between Ōtsu and Moriyama, and has a toll. In Japan most petrol stations are full-service (満タン fill it up) or self-service (セルフ); road and toll details change, so check before you go."
+  },
+  {
+   "label": "New words:",
+   "text": "湖 みずうみ lake · 六分の一 ろくぶんのいち one sixth · 鳥居 とりい shrine gate · 雲 くも cloud · 今にも いまにも at any moment (L43) · ガソリン petrol (L43) · ガソリンスタンド petrol station · 満タン まんタン full tank · やむ stop (rain) · 国道 こくどう national road · 渡る わたる cross · 場所 ばしょ place · お参り おまいり visit to a shrine · 夕日 ゆうひ evening sun · 電池 でんち battery · 切れる きれる run out (L43)"
+  },
+  {
+   "label": "Grammar (recent first):",
+   "text": "撮れそう / 降りそう / なくなりそう / おいしそうな / おいしそうだった / 大変そう / やみそう / きれいそう / 切れそう (L43 ～そうです) · 行ってきます / 買ってきます / 撮ってきます / 聞いてきましょうか (L43 ～てきます) · 写真を撮るのにいい場所 (L42) · 行けるかどうか / どのぐらいかかるか (L40) · 明るいので / 多いので / おいしそうだったので (L39) · 歩くのは (L38) · 来てよかった (L39 cause) · してもらう / 撮ってもらえませんか (L24, L26) · あったら (L25)"
+  },
+  {
+   "label": "Swap in:",
+   "text": "白鬚神社 → 長浜（ながはま, Nagahama）· お茶 → コーヒー · おにぎり → サンドイッチ · 琵琶湖大橋 → 近江八幡（おうみはちまん）"
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "format": "kaiwa/1",
+ "id": "tokoya-takayama",
+ "kind": "dialogue",
+ "page_title": "Tokoya Takayama Kaiwa",
+ "eyebrow": "Kaiwa · N4 · 床屋で",
+ "title": "短くしてください",
+ "subtitle": "Getting a haircut at a barber's in Takayama",
+ "scene": "A quiet weekday morning in Takayama. Halfway through the trip, the traveller walks into a small local barber's shop without a booking.",
+ "level": {
+  "jlpt": "N4",
+  "minna_max": 44,
+  "focus": [
+   40,
+   44
+  ]
+ },
+ "meta": "Minna L1–44, focus L40–44. Beyond L44: none; barber keigo listed under Staff phrases.",
+ "tags": [
+  "hida",
+  "people",
+  "winter"
+ ],
+ "created": "2026-12-20",
+ "roles": [
+  {
+   "id": "A",
+   "ja": "客",
+   "en": "Customer"
+  },
+  {
+   "id": "B",
+   "ja": "理容師",
+   "en": "Barber"
+  }
+ ],
+ "lines": [
+  {
+   "who": "B",
+   "ja": "いらっしゃいませ。",
+   "kana": "いらっしゃいませ。",
+   "en": "Good morning, come in.",
+   "kw": "いらっしゃいませ"
+  },
+  {
+   "who": "A",
+   "ja": "カットをお願いしたいんですが、予約していなくても大丈夫ですか。",
+   "kana": "カットをおねがいしたいんですが、よやくしていなくてもだいじょうぶですか。",
+   "en": "I'd like a haircut. Is it all right without a booking?",
+   "kw": "カット・予約していなくても・大丈夫"
+  },
+  {
+   "who": "B",
+   "ja": "はい、大丈夫ですよ。こちらへどうぞ。どういうふうになさいますか。",
+   "kana": "はい、だいじょうぶですよ。こちらへどうぞ。どういうふうになさいますか。",
+   "en": "Yes, that's fine. This way, please. How would you like it?",
+   "kw": "こちらへどうぞ・どういうふうに"
+  },
+  {
+   "who": "A",
+   "ja": "旅行中なので、洗いやすくて、乾きやすい髪にしたいんです。",
+   "kana": "りょこうちゅうなので、あらいやすくて、かわきやすいかみにしたいんです。",
+   "en": "I'm travelling, so I'd like hair that's easy to wash and dries quickly.",
+   "kw": "旅行中なので・洗いやすくて・乾きやすい髪にしたい"
+  },
+  {
+   "who": "B",
+   "ja": "わかりました。長さはどのぐらいにしましょうか。",
+   "kana": "わかりました。ながさはどのぐらいにしましょうか。",
+   "en": "I see. How long shall I make it?",
+   "kw": "長さ・どのぐらいにしましょうか"
+  },
+  {
+   "who": "A",
+   "ja": "横と後ろは短くしてください。でも、上はあまり短くしないでください。",
+   "kana": "よことうしろはみじかくしてください。でも、うえはあまりみじかくしないでください。",
+   "en": "Short on the sides and back, please. But not too short on top.",
+   "kw": "横と後ろ・短くして・上は短くしないで"
+  },
+  {
+   "who": "B",
+   "ja": "前髪はどうしますか。",
+   "kana": "まえがみはどうしますか。",
+   "en": "What about the fringe?",
+   "kw": "前髪・どうします"
+  },
+  {
+   "who": "A",
+   "ja": "目に入って見にくいので、少し切ってください。",
+   "kana": "めにはいってみにくいので、すこしきってください。",
+   "en": "It gets in my eyes and I can't see well, so please take a little off.",
+   "kw": "目に入って・見にくいので・少し切って"
+  },
+  {
+   "who": "B",
+   "ja": "かしこまりました。……今日は観光ですか。",
+   "kana": "かしこまりました。……きょうはかんこうですか。",
+   "en": "Certainly. …Are you here sightseeing?",
+   "kw": "かしこまりました・観光"
+  },
+  {
+   "who": "A",
+   "ja": "ええ。ベルギーから来ました。高山は町がきれいで、歩きやすいですね。",
+   "kana": "ええ。ベルギーからきました。たかやまはまちがきれいで、あるきやすいですね。",
+   "en": "Yes, I'm from Belgium. Takayama is a pretty town and easy to walk around.",
+   "kw": "ベルギーから・町がきれいで・歩きやすい"
+  },
+  {
+   "who": "B",
+   "ja": "ありがとうございます。でも、冬は道が凍って、すべりやすいので、気をつけてくださいね。",
+   "kana": "ありがとうございます。でも、ふゆはみちがこおって、すべりやすいので、きをつけてくださいね。",
+   "en": "Thank you. But in winter the roads freeze and get slippery, so do be careful.",
+   "kw": "冬は道が凍って・すべりやすいので・気をつけて"
+  },
+  {
+   "who": "A",
+   "ja": "はい。昨日は朝市でお土産を買いすぎて、かばんが重くなってしまいました。",
+   "kana": "はい。きのうはあさいちでおみやげをかいすぎて、かばんがおもくなってしまいました。",
+   "en": "I will. Yesterday I bought too many souvenirs at the morning market and my bag got heavy.",
+   "kw": "朝市・お土産を買いすぎて・重くなってしまいました"
+  },
+  {
+   "who": "B",
+   "ja": "ははは。朝市は楽しいですからね。……お湯の温度はいかがですか。熱すぎませんか。",
+   "kana": "ははは。あさいちはたのしいですからね。……おゆのおんどはいかがですか。あつすぎませんか。",
+   "en": "Ha ha, the morning market is fun. …How's the water temperature? Not too hot?",
+   "kw": "朝市は楽しい・お湯の温度・熱すぎません"
+  },
+  {
+   "who": "A",
+   "ja": "ちょうどいいです。気持ちがいいですね。",
+   "kana": "ちょうどいいです。きもちがいいですね。",
+   "en": "Just right. That feels good.",
+   "kw": "ちょうどいい・気持ちがいい"
+  },
+  {
+   "who": "B",
+   "ja": "ひげもそりましょうか。",
+   "kana": "ひげもそりましょうか。",
+   "en": "Shall I give you a shave as well?",
+   "kw": "ひげ・そりましょうか"
+  },
+  {
+   "who": "A",
+   "ja": "ひげはこのままにしてください。少し長いほうが好きなんです。",
+   "kana": "ひげはこのままにしてください。すこしながいほうがすきなんです。",
+   "en": "Please leave the beard as it is. I like it a bit long.",
+   "kw": "ひげ・このままにして・長いほうが好き"
+  },
+  {
+   "who": "B",
+   "ja": "はい。……これでよろしいでしょうか。",
+   "kana": "はい。……これでよろしいでしょうか。",
+   "en": "Very well. …How is this?",
+   "kw": "これでよろしいでしょうか"
+  },
+  {
+   "who": "A",
+   "ja": "うーん、横がまだ少し長すぎますね。もう少し短くしてもらえますか。",
+   "kana": "うーん、よこがまだすこしながすぎますね。もうすこしみじかくしてもらえますか。",
+   "en": "Hmm, the sides are still a bit too long. Could you make them a little shorter?",
+   "kw": "横がまだ長すぎます・もう少し短くして"
+  },
+  {
+   "who": "B",
+   "ja": "はい。……これでいかがですか。",
+   "kana": "はい。……これでいかがですか。",
+   "en": "Sure. …How about now?",
+   "kw": "これでいかがですか"
+  },
+  {
+   "who": "A",
+   "ja": "ちょうどいいです。軽くなりました。これなら毎朝、楽です。",
+   "kana": "ちょうどいいです。かるくなりました。これならまいあさ、らくです。",
+   "en": "Perfect. It feels lighter. This will make mornings easy.",
+   "kw": "軽くなりました・これなら・楽"
+  },
+  {
+   "who": "B",
+   "ja": "お疲れさまでした。三千五百円です。",
+   "kana": "おつかれさまでした。さんぜんごひゃくえんです。",
+   "en": "All done. That's 3,500 yen.",
+   "kw": "お疲れさまでした・三千五百円"
+  },
+  {
+   "who": "A",
+   "ja": "あのう、この近くに、静かで入りやすい喫茶店はありませんか。",
+   "kana": "あのう、このちかくに、しずかではいりやすいきっさてんはありませんか。",
+   "en": "Er, is there a quiet café near here that's easy to walk into?",
+   "kw": "静かで入りやすい喫茶店"
+  },
+  {
+   "who": "B",
+   "ja": "宮川の近くに古い喫茶店がありますよ。コーヒーが濃すぎなくて、飲みやすいです。",
+   "kana": "みやがわのちかくにふるいきっさてんがありますよ。コーヒーがこすぎなくて、のみやすいです。",
+   "en": "There's an old café near the Miyagawa river. The coffee isn't too strong and it's easy to drink.",
+   "kw": "宮川の近く・濃すぎなくて・飲みやすい"
+  }
+ ],
+ "curveballs": [
+  {
+   "by": "B",
+   "en": "After line 08: the barber suggests a style from a photo.",
+   "ja": "前髪は、この写真みたいにしましょうか。",
+   "kana": "まえがみは、このしゃしんみたいにしましょうか。",
+   "reply_ja": "いいえ、それは短すぎます。もう少し長くしてください。",
+   "reply_kana": "いいえ、それはみじかすぎます。もうすこしながくしてください。",
+   "reply_en": "No, that's too short. Please leave it a bit longer."
+  },
+  {
+   "by": "A",
+   "en": "After line 17: ask to see the back in a mirror.",
+   "ja": "後ろも見せていただけますか。",
+   "kana": "うしろもみせていただけますか。",
+   "reply_ja": "はい、どうぞ。後ろはこんな感じです。",
+   "reply_kana": "はい、どうぞ。うしろはこんなかんじです。",
+   "reply_en": "Of course. This is how the back looks."
+  },
+  {
+   "by": "B",
+   "en": "After line 20: the barber offers hair wax.",
+   "ja": "ワックスをつけましょうか。",
+   "kana": "ワックスをつけましょうか。",
+   "reply_ja": "いいえ、つけないでください。自然な感じにしたいんです。",
+   "reply_kana": "いいえ、つけないでください。しぜんなかんじにしたいんです。",
+   "reply_en": "No thanks, please don't. I'd like it to look natural."
+  }
+ ],
+ "notes": [
+  {
+   "label": "Background:",
+   "text": "A Japanese barber's (床屋 / 理容店, look for the spinning red-white-blue pole) usually includes a shampoo, often a shave and a short shoulder massage in the price; 3,000–4,500 yen is common in a local shop, while quick-cut chains are cheaper and do the cut only. Many small shops are closed on Mondays (the traditional barbers' day off) and take cash only. Old cafés (喫茶店) near the Miyagawa river and in the old town are a good place to warm up in winter; the streets of Takayama are often icy from December to February. Prices and closing days vary: check locally."
+  },
+  {
+   "label": "New words:",
+   "text": "床屋 とこや barber's · 理容師 りようし barber · カット haircut · 予約 よやく booking · 洗う あらう wash · 乾く かわく dry (L44) · 髪 かみ hair · 長さ ながさ length · 横 よこ side · 前髪 まえがみ fringe · 凍る こおる freeze · すべる slip (L44) · 朝市 あさいち morning market · ひげ beard · そる shave · 軽い かるい light · 楽 らく easy, comfortable · 濃い こい strong, thick (L44) · 感じ かんじ look, feel · 自然 しぜん natural"
+  },
+  {
+   "label": "Staff phrases to recognise:",
+   "text": "どういうふうになさいますか how would you like it · どのぐらいにしましょうか how long shall I make it · かしこまりました certainly · いかがですか how is it · これでよろしいでしょうか is this all right · お疲れさまでした all done, thank you (L44)"
+  },
+  {
+   "label": "Grammar (recent first):",
+   "text": "洗いやすくて / 乾きやすい / 見にくい / 歩きやすい / すべりやすい / 入りやすい / 飲みやすい (L44 ～やすい / ～にくい) · 買いすぎて / 熱すぎませんか / 長すぎます / 濃すぎなくて / 短すぎます (L44 ～すぎます) · 乾きやすい髪にしたい / 短くして / 短くしないで / このままにして / どのぐらいにしましょうか / 写真みたいに (L44 ～く/～にします) · 見せていただけますか (L41) · 長さ (L40) · 旅行中なので / 見にくいので (L39) · 予約していなくても (L25) · これなら (L35) · 重くなってしまいました (L29)"
+  },
+  {
+   "label": "Swap in:",
+   "text": "横と後ろ → 全部（ぜんぶ）· 朝市 → 古い町並み（ふるいまちなみ）· 喫茶店 → ラーメン屋 · 三千五百円 → 四千円"
+  }
+ ]
+}

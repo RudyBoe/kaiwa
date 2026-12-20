@@ -1,0 +1,226 @@
+{
+ "format": "kaiwa/1",
+ "id": "omihachiman-story",
+ "kind": "story",
+ "page_title": "Omi Hachiman Monogatari",
+ "eyebrow": "Story · N4 · 近江八幡で",
+ "title": "雨が降りそうな日の舟",
+ "subtitle": "A boat ride on a rainy-looking day in Ōmi-Hachiman",
+ "scene": "Back home, the traveller tells a friend about an afternoon in Ōmi-Hachiman, an old merchant town near Lake Biwa: a canal boat under heavy clouds and a long queue for cake.",
+ "level": {
+  "jlpt": "N4",
+  "minna_max": 43,
+  "focus": [
+   39,
+   43
+  ]
+ },
+ "meta": "Minna L1–43, focus L39–43. Beyond L43: 焼きたて (freshly baked, new word).",
+ "tags": [
+  "shiga",
+  "sightseeing",
+  "food"
+ ],
+ "created": "2026-12-20",
+ "roles": [
+  {
+   "id": "A",
+   "ja": "語り手",
+   "en": "Teller"
+  },
+  {
+   "id": "B",
+   "ja": "聞き手",
+   "en": "Listener"
+  }
+ ],
+ "lines": [
+  {
+   "n": "01",
+   "who": "A",
+   "ja": "日本を旅行したとき、琵琶湖の近くの近江八幡という古い町に寄りました。",
+   "kana": "にほんをりょこうしたとき、びわこのちかくのおうみはちまんというふるいまちによりました。",
+   "en": "When I travelled in Japan, I stopped at an old town near Lake Biwa called Ōmi-Hachiman.",
+   "kw": "琵琶湖の近く・近江八幡という町・寄りました"
+  },
+  {
+   "n": "02",
+   "who": "A",
+   "ja": "駅からバスで十分ぐらい行くと、昔の商人の家がたくさん残っている通りがあります。",
+   "kana": "えきからバスでじっぷんぐらいいくと、むかしのしょうにんのいえがたくさんのこっているとおりがあります。",
+   "en": "About ten minutes by bus from the station, there's a street with lots of old merchants' houses.",
+   "kw": "バスで十分・商人の家・残っている通り"
+  },
+  {
+   "n": "03",
+   "who": "A",
+   "ja": "町の真ん中には「八幡堀」という古い川があって、舟に乗ることができます。",
+   "kana": "まちのまんなかには「はちまんぼり」というふるいかわがあって、ふねにのることができます。",
+   "en": "In the middle of the town there's an old canal called Hachiman-bori, and you can take a boat.",
+   "kw": "八幡堀という川・舟に乗ることができます"
+  },
+  {
+   "n": "04",
+   "who": "A",
+   "ja": "舟に乗る前に空を見ると、今にも雨が降りそうでした。",
+   "kana": "ふねにのるまえにそらをみると、いまにもあめがふりそうでした。",
+   "en": "When I looked at the sky before getting on, it looked like it would rain any minute.",
+   "kw": "空を見ると・今にも・降りそうでした"
+  },
+  {
+   "n": "05",
+   "who": "A",
+   "ja": "「やめようか」と思ったとき、優しそうな船頭さんが「傘を貸してあげますよ」と言ってくれました。",
+   "kana": "「やめようか」とおもったとき、やさしそうなせんどうさんが「かさをかしてあげますよ」といってくれました。",
+   "en": "Just as I thought of giving up, a kind-looking boatman said, 'I'll lend you an umbrella.'",
+   "kw": "やめようか・優しそうな船頭さん・傘を貸して"
+  },
+  {
+   "n": "06",
+   "who": "A",
+   "ja": "舟はゆっくり進んで、柳の木や白い蔵がとてもきれいでした。",
+   "kana": "ふねはゆっくりすすんで、やなぎのきやしろいくらがとてもきれいでした。",
+   "en": "The boat moved slowly, and the willow trees and white storehouses were beautiful.",
+   "kw": "ゆっくり進んで・柳の木・白い蔵"
+  },
+  {
+   "n": "07",
+   "who": "A",
+   "ja": "船頭さんは、昔の商人がこの川で荷物を運んだ話をしてくれました。",
+   "kana": "せんどうさんは、むかしのしょうにんがこのかわでにもつをはこんだはなしをしてくれました。",
+   "en": "The boatman told us how merchants long ago carried their goods along this canal.",
+   "kw": "昔の商人・荷物を運んだ話・してくれました"
+  },
+  {
+   "n": "08",
+   "who": "A",
+   "ja": "途中で雨が降りましたが、傘を貸してもらったので、大丈夫でした。",
+   "kana": "とちゅうであめがふりましたが、かさをかしてもらったので、だいじょうぶでした。",
+   "en": "It rained on the way, but I was fine because he'd lent me an umbrella.",
+   "kw": "途中で雨・貸してもらったので・大丈夫"
+  },
+  {
+   "n": "09",
+   "who": "A",
+   "ja": "舟を降りてから、友だちに「ちょっとお菓子を買ってくるね」と言って、有名なバームクーヘンの店へ行きました。",
+   "kana": "ふねをおりてから、ともだちに「ちょっとおかしをかってくるね」といって、ゆうめいなバームクーヘンのみせへいきました。",
+   "en": "After the boat, I told my friend, 'I'll just go and get some cake,' and went to a famous baumkuchen shop.",
+   "kw": "舟を降りてから・お菓子を買ってくる・バームクーヘンの店"
+  },
+  {
+   "n": "10",
+   "who": "A",
+   "ja": "店の前には長い列があって、焼きたてのバームクーヘンがとてもおいしそうでした。",
+   "kana": "みせのまえにはながいれつがあって、やきたてのバームクーヘンがとてもおいしそうでした。",
+   "en": "There was a long queue outside, and the freshly baked baumkuchen looked delicious.",
+   "kw": "長い列・焼きたて・おいしそうでした"
+  },
+  {
+   "n": "11",
+   "who": "A",
+   "ja": "三十分並んで買ってきたら、友だちが「わあ、おいしそう！」と言って、すぐ半分食べてしまいました。",
+   "kana": "さんじゅっぷんならんでかってきたら、ともだちが「わあ、おいしそう！」といって、すぐはんぶんたべてしまいました。",
+   "en": "I queued for thirty minutes, and when I came back my friend said, 'Wow, that looks good!' and ate half of it straight away.",
+   "kw": "三十分並んで・買ってきたら・半分食べてしまいました"
+  },
+  {
+   "n": "12",
+   "who": "A",
+   "ja": "帰るとき、雨がやんで、夕方の空がとてもきれいでした。",
+   "kana": "かえるとき、あめがやんで、ゆうがたのそらがとてもきれいでした。",
+   "en": "On the way home the rain stopped, and the evening sky was beautiful.",
+   "kw": "帰るとき・雨がやんで・夕方の空"
+  },
+  {
+   "n": "13",
+   "who": "A",
+   "ja": "雨が降りそうな日でも、行ってよかったと思います。皆さんもぜひ行ってみてください。",
+   "kana": "あめがふりそうなひでも、いってよかったとおもいます。みなさんもぜひいってみてください。",
+   "en": "Even on a day that looked like rain, I'm glad I went. Do go and see it yourselves.",
+   "kw": "降りそうな日でも・行ってよかった・行ってみて"
+  }
+ ],
+ "questions": [
+  {
+   "by": "B",
+   "ja": "近江八幡はどこにありますか。",
+   "kana": "おうみはちまんはどこにありますか。",
+   "en": "Where is Ōmi-Hachiman?",
+   "answer": "01"
+  },
+  {
+   "by": "B",
+   "ja": "駅から古い通りまで、何で行きますか。",
+   "kana": "えきからふるいとおりまで、なんでいきますか。",
+   "en": "How do you get from the station to the old street?",
+   "answer": "02"
+  },
+  {
+   "by": "B",
+   "ja": "町の真ん中に何がありますか。",
+   "kana": "まちのまんなかになにがありますか。",
+   "en": "What is in the middle of the town?",
+   "answer": "03"
+  },
+  {
+   "by": "B",
+   "ja": "舟に乗る前、空はどうでしたか。",
+   "kana": "ふねにのるまえ、そらはどうでしたか。",
+   "en": "What was the sky like before the boat ride?",
+   "answer": "04"
+  },
+  {
+   "by": "B",
+   "ja": "船頭さんはどんな人でしたか。何と言いましたか。",
+   "kana": "せんどうさんはどんなひとでしたか。なんといいましたか。",
+   "en": "What was the boatman like, and what did he say?",
+   "answer": "05"
+  },
+  {
+   "by": "B",
+   "ja": "船頭さんはどんな話をしてくれましたか。",
+   "kana": "せんどうさんはどんなはなしをしてくれましたか。",
+   "en": "What did the boatman tell you about?",
+   "answer": "07"
+  },
+  {
+   "by": "B",
+   "ja": "雨が降ったとき、どうして大丈夫でしたか。",
+   "kana": "あめがふったとき、どうしてだいじょうぶでしたか。",
+   "en": "Why were you fine when it rained?",
+   "answer": "08"
+  },
+  {
+   "by": "B",
+   "ja": "店の前はどうでしたか。",
+   "kana": "みせのまえはどうでしたか。",
+   "en": "What was it like in front of the shop?",
+   "answer": "10"
+  },
+  {
+   "by": "B",
+   "ja": "友だちはバームクーヘンを見て、どうしましたか。",
+   "kana": "ともだちはバームクーヘンをみて、どうしましたか。",
+   "en": "What did your friend do when they saw the baumkuchen?",
+   "answer": "11"
+  }
+ ],
+ "notes": [
+  {
+   "label": "Background:",
+   "text": "Ōmi-Hachiman (近江八幡) on the east side of Lake Biwa grew rich on its Ōmi merchants (近江商人). Hachiman-bori (八幡堀) is an old canal lined with willows and white-walled storehouses; several operators run roughly half-hour hand-rowed or motor boat trips. The old streets (新町通り and around) are about ten minutes by bus from JR Ōmi-Hachiman Station. The town is also home to a well-known baumkuchen maker whose shop beside the canal often has a queue. Boat times, prices and shop hours change by season: check before you go."
+  },
+  {
+   "label": "New words:",
+   "text": "寄る よる stop by · 商人 しょうにん merchant · 残る のこる remain · 通り とおり street · 堀 ほり canal, moat · 舟 ふね boat · 優しい やさしい kind (L43) · 船頭 せんどう boatman · 進む すすむ move forward · 柳 やなぎ willow · 蔵 くら storehouse · 運ぶ はこぶ carry · 列 れつ queue · 焼きたて やきたて freshly baked · 並ぶ ならぶ queue up · 半分 はんぶん half"
+  },
+  {
+   "label": "Grammar (recent first):",
+   "text": "降りそうでした / 優しそうな / おいしそうでした / おいしそう！/ 降りそうな日 (L43 ～そうです) · 買ってくるね / 買ってきたら (L43 ～てきます) · 貸してもらったので (L39) · 行ってみて (L40) · 行ってよかった (L39) · 半分 (L42) · 見ると / 行くと (L23) · やめようか (L31) · 食べてしまいました (L29) · 言ってくれました / してくれました (L24)"
+  },
+  {
+   "label": "Swap in:",
+   "text": "バームクーヘン → 近江牛のコロッケ（おうみぎゅう, Ōmi beef croquette）· 傘 → タオル · 三十分 → 一時間 · 近江八幡 → 彦根（ひこね）"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "format": "kaiwa/1",
+ "id": "manneken-pis-story",
+ "kind": "story",
+ "page_title": "Manneken Pis Monogatari",
+ "eyebrow": "Story · N4 · お土産の話",
+ "title": "小さい男の子の像",
+ "subtitle": "The little boy of Brussels: an omiyage story",
+ "scene": "At the host's table, the traveller hands over a box of Belgian chocolates with Manneken Pis on the lid, and tells the story behind it.",
+ "level": {
+  "jlpt": "N4",
+  "minna_max": 41,
+  "focus": [
+   37,
+   41
+  ]
+ },
+ "meta": "Minna L1–41, focus L37–41. Beyond L41: 着せる (dress someone, new word).",
+ "tags": [
+  "people",
+  "sightseeing"
+ ],
+ "created": "2026-12-20",
+ "roles": [
+  {
+   "id": "A",
+   "ja": "語り手",
+   "en": "Teller"
+  },
+  {
+   "id": "B",
+   "ja": "聞き手",
+   "en": "Listener"
+  }
+ ],
+ "lines": [
+  {
+   "n": "01",
+   "who": "A",
+   "ja": "これはベルギーのお土産です。ブリュッセルで買ったチョコレートです。",
+   "kana": "これはベルギーのおみやげです。ブリュッセルでかったチョコレートです。",
+   "en": "This is a souvenir from Belgium: chocolates I bought in Brussels.",
+   "kw": "お土産・ブリュッセル・チョコレート"
+  },
+  {
+   "n": "02",
+   "who": "A",
+   "ja": "箱の絵を見てください。小さい男の子がおしっこをしていますね。",
+   "kana": "はこのえをみてください。ちいさいおとこのこがおしっこをしていますね。",
+   "en": "Look at the picture on the box. A little boy is having a pee, isn't he?",
+   "kw": "箱の絵・男の子・おしっこ"
+  },
+  {
+   "n": "03",
+   "who": "A",
+   "ja": "これはブリュッセルの有名な像で、「マネケン・ピス」と呼ばれています。",
+   "kana": "これはブリュッセルのゆうめいなぞうで、「マネケン・ピス」とよばれています。",
+   "en": "It's a famous statue in Brussels, called Manneken Pis.",
+   "kw": "有名な像・マネケン・ピス・呼ばれています"
+  },
+  {
+   "n": "04",
+   "who": "A",
+   "ja": "高さは五十五センチぐらいで、とても小さいので、初めて見た人はびっくりします。",
+   "kana": "たかさはごじゅうごセンチぐらいで、とてもちいさいので、はじめてみたひとはびっくりします。",
+   "en": "It's only about 55 cm tall, so people who see it for the first time are surprised.",
+   "kw": "高さ・五十五センチ・小さいので・びっくり"
+  },
+  {
+   "n": "05",
+   "who": "A",
+   "ja": "この像について、いろいろな話が伝えられています。一つは、町を助けた男の子の話です。",
+   "kana": "このぞうについて、いろいろなはなしがつたえられています。ひとつは、まちをたすけたおとこのこのはなしです。",
+   "en": "Many stories about this statue have been handed down. One is about a boy who saved the town.",
+   "kw": "いろいろな話・伝えられています・町を助けた"
+  },
+  {
+   "n": "06",
+   "who": "A",
+   "ja": "昔、敵が町の近くに爆弾を置いて、火をつけました。",
+   "kana": "むかし、てきがまちのちかくにばくだんをおいて、ひをつけました。",
+   "en": "Long ago, an enemy put a bomb near the town and lit the fuse.",
+   "kw": "敵・爆弾・火をつけました"
+  },
+  {
+   "n": "07",
+   "who": "A",
+   "ja": "男の子はその火におしっこをかけて、消したと言われています。",
+   "kana": "おとこのこはそのひにおしっこをかけて、けしたといわれています。",
+   "en": "They say the boy put the fire out by peeing on it.",
+   "kw": "おしっこをかけて・消した・言われています"
+  },
+  {
+   "n": "08",
+   "who": "A",
+   "ja": "町の人たちはとても喜んで、その男の子の像を作りました。",
+   "kana": "まちのひとたちはとてもよろこんで、そのおとこのこのぞうをつくりました。",
+   "en": "The townspeople were overjoyed and made a statue of the boy.",
+   "kw": "喜んで・男の子の像・作りました"
+  },
+  {
+   "n": "09",
+   "who": "A",
+   "ja": "最初の像は千六百十九年に作られました。今、町にあるのはコピーです。",
+   "kana": "さいしょのぞうはせんろっぴゃくじゅうきゅうねんにつくられました。いま、まちにあるのはコピーです。",
+   "en": "The first statue was made in 1619. The one in the street now is a copy.",
+   "kw": "1619年・作られました・町にあるのは・コピー"
+  },
+  {
+   "n": "10",
+   "who": "A",
+   "ja": "おもしろいのは、この男の子が千着以上の服を持っていることです。",
+   "kana": "おもしろいのは、このおとこのこがせんちゃくいじょうのふくをもっていることです。",
+   "en": "The fun part is that this boy owns more than a thousand outfits.",
+   "kw": "おもしろいのは・千着以上の服"
+  },
+  {
+   "n": "11",
+   "who": "A",
+   "ja": "世界のいろいろな国の人が、私たちの小さい男の子に服をくださるんです。",
+   "kana": "せかいのいろいろなくにのひとが、わたしたちのちいさいおとこのこにふくをくださるんです。",
+   "en": "People from all over the world give clothes to our little boy.",
+   "kw": "世界の国の人・私たちの男の子・服をくださる"
+  },
+  {
+   "n": "12",
+   "who": "A",
+   "ja": "特別な日には、町の人が男の子に服を着せてやります。",
+   "kana": "とくべつなひには、まちのひとがおとこのこにふくをきせてやります。",
+   "en": "On special days, the people of the town dress the boy up.",
+   "kw": "特別な日・服を着せてやります"
+  },
+  {
+   "n": "13",
+   "who": "A",
+   "ja": "去年の十二月、ガイドさんに町を案内していただいて、サンタクロースの服を着た男の子を見ました。",
+   "kana": "きょねんのじゅうにがつ、ガイドさんにまちをあんないしていただいて、サンタクロースのふくをきたおとこのこをみました。",
+   "en": "Last December a guide showed me round, and I saw the boy in a Santa Claus outfit.",
+   "kw": "ガイドさんに案内していただいて・サンタクロースの服"
+  },
+  {
+   "n": "14",
+   "who": "A",
+   "ja": "どうぞ、皆さんで食べてください。気に入っていただけたら、うれしいです。",
+   "kana": "どうぞ、みなさんでたべてください。きにいっていただけたら、うれしいです。",
+   "en": "Please share them with everyone. I'll be happy if you like them.",
+   "kw": "皆さんで・気に入っていただけたら"
+  }
+ ],
+ "questions": [
+  {
+   "by": "B",
+   "ja": "これはどこのお土産ですか。",
+   "kana": "これはどこのおみやげですか。",
+   "en": "Where is this souvenir from?",
+   "answer": "01"
+  },
+  {
+   "by": "B",
+   "ja": "箱の絵に何がありますか。",
+   "kana": "はこのえになにがありますか。",
+   "en": "What's in the picture on the box?",
+   "answer": "02"
+  },
+  {
+   "by": "B",
+   "ja": "その像は何と呼ばれていますか。",
+   "kana": "そのぞうはなんとよばれていますか。",
+   "en": "What is the statue called?",
+   "answer": "03"
+  },
+  {
+   "by": "B",
+   "ja": "像の高さはどのぐらいですか。",
+   "kana": "ぞうのたかさはどのぐらいですか。",
+   "en": "How tall is the statue?",
+   "answer": "04"
+  },
+  {
+   "by": "B",
+   "ja": "男の子はどうやって町を助けましたか。",
+   "kana": "おとこのこはどうやってまちをたすけましたか。",
+   "en": "How did the boy save the town?",
+   "answer": "07"
+  },
+  {
+   "by": "B",
+   "ja": "最初の像はいつ作られましたか。",
+   "kana": "さいしょのぞうはいつつくられましたか。",
+   "en": "When was the first statue made?",
+   "answer": "09"
+  },
+  {
+   "by": "B",
+   "ja": "男の子は服を何着ぐらい持っていますか。",
+   "kana": "おとこのこはふくをなんちゃくぐらいもっていますか。",
+   "en": "How many outfits does the boy have?",
+   "answer": "10"
+  },
+  {
+   "by": "B",
+   "ja": "だれが男の子に服をくださいますか。",
+   "kana": "だれがおとこのこにふくをくださいますか。",
+   "en": "Who gives the boy clothes?",
+   "answer": "11"
+  },
+  {
+   "by": "B",
+   "ja": "去年の十二月、男の子はどんな服を着ていましたか。",
+   "kana": "きょねんのじゅうにがつ、おとこのこはどんなふくをきていましたか。",
+   "en": "What was the boy wearing last December?",
+   "answer": "13"
+  }
+ ],
+ "notes": [
+  {
+   "label": "Background:",
+   "text": "Manneken Pis (マネケン・ピス) is a small bronze fountain statue a few streets from the Grand-Place in Brussels, about 55 cm tall. The statue in the street has been a copy since 1965; the 17th-century original (by Jérôme Duquesnoy the Elder, 1619) is kept in the Brussels City Museum. His wardrobe of more than a thousand costumes, many of them gifts from countries and associations, is shown at the GardeRobe MannekenPis museum, and he is dressed on set days following a published calendar. There are several legends; the burning fuse is the one most often told. In Japan, マネケン is also the name of a Belgian-waffle chain from Osaka, so many Japanese know the name."
+  },
+  {
+   "label": "New words:",
+   "text": "像 ぞう statue · 呼ぶ よぶ call · 伝える つたえる hand down · 助ける たすける save (L41) · 敵 てき enemy · 爆弾 ばくだん bomb · 消す けす put out · 喜ぶ よろこぶ be glad · ～着 ～ちゃく counter for clothes · 特別 とくべつ special · 着せる きせる dress (someone) · 気に入る きにいる like, be pleased with"
+  },
+  {
+   "label": "Grammar (recent first):",
+   "text": "服をくださる (in-group: 私たちの男の子 = 'our' boy, so くださる fits) / ガイドさんに案内していただいて / 気に入っていただけたら / 着せてやります (L41) · 高さ (L40) · 小さいので (L39) · おもしろいのは / 町にあるのは (L38) · 呼ばれています / 伝えられています / 言われています / 作られました (L37) · 着た男の子 / 買ったチョコレート (L22)"
+  },
+  {
+   "label": "Swap in:",
+   "text": "チョコレート → スペキュロス（Belgian biscuits）· ブリュッセル → アントワープ · サンタクロース → 消防士（しょうぼうし, firefighter）· 千着 → 千百着"
+  }
+ ]
+}

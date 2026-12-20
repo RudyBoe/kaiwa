@@ -1,0 +1,251 @@
+{
+ "format": "kaiwa/1",
+ "id": "masuzushi-toyama",
+ "kind": "dialogue",
+ "page_title": "Masuzushi Kaiwa",
+ "eyebrow": "Kaiwa · N4 · ますのすしの店で",
+ "title": "笹は何のためですか",
+ "subtitle": "Buying masu-zushi at a family shop in Toyama",
+ "scene": "Late morning in Toyama city. The traveller wants a present for the next host and lunch for tomorrow's drive, and stops at a small family-run masu-zushi shop.",
+ "level": {
+  "jlpt": "N4",
+  "minna_max": 42,
+  "focus": [
+   38,
+   42
+  ]
+ },
+ "meta": "Minna L1–42, focus L38–42. Beyond L42: none; staff keigo listed under Staff phrases.",
+ "tags": [
+  "toyama",
+  "food",
+  "shopping"
+ ],
+ "created": "2026-12-20",
+ "roles": [
+  {
+   "id": "A",
+   "ja": "客",
+   "en": "Customer"
+  },
+  {
+   "id": "B",
+   "ja": "店の人",
+   "en": "Shop staff"
+  }
+ ],
+ "lines": [
+  {
+   "who": "B",
+   "ja": "いらっしゃいませ。どうぞ、ご覧ください。",
+   "kana": "いらっしゃいませ。どうぞ、ごらんください。",
+   "en": "Welcome. Please have a look.",
+   "kw": "いらっしゃいませ・ご覧ください"
+  },
+  {
+   "who": "A",
+   "ja": "すみません、これがますのすしですか。",
+   "kana": "すみません、これがますのすしですか。",
+   "en": "Excuse me, is this masu-zushi?",
+   "kw": "ますのすし"
+  },
+  {
+   "who": "B",
+   "ja": "はい、富山の名物です。ますという魚とご飯で作ったおすしです。",
+   "kana": "はい、とやまのめいぶつです。ますというさかなとごはんでつくったおすしです。",
+   "en": "Yes, it's Toyama's speciality: sushi made with a fish called masu and rice.",
+   "kw": "富山の名物・ますという魚・ご飯で作った"
+  },
+  {
+   "who": "A",
+   "ja": "きれいな丸い箱ですね。この緑の葉っぱは、何のために入っているんですか。",
+   "kana": "きれいなまるいはこですね。このみどりのはっぱは、なんのためにはいっているんですか。",
+   "en": "What a lovely round box. What's this green leaf in there for?",
+   "kw": "丸い箱・緑の葉っぱ・何のために"
+  },
+  {
+   "who": "B",
+   "ja": "笹の葉です。おすしを包むのに使います。魚が悪くならないように、昔から笹で包んでいるんです。",
+   "kana": "ささのはです。おすしをつつむのにつかいます。さかながわるくならないように、むかしからささでつつんでいるんです。",
+   "en": "Bamboo-grass leaves. They're for wrapping the sushi. We've wrapped it in them for ages so the fish doesn't spoil.",
+   "kw": "笹の葉・包むのに使います・悪くならないように"
+  },
+  {
+   "who": "A",
+   "ja": "この竹の棒とゴムは、何に使うんですか。",
+   "kana": "このたけのぼうとゴムは、なににつかうんですか。",
+   "en": "And what are these bamboo sticks and rubber bands for?",
+   "kw": "竹の棒・ゴム・何に使う"
+  },
+  {
+   "who": "B",
+   "ja": "上からおすしを押すのに使います。押すと、ご飯と魚がよくくっつくんです。",
+   "kana": "うえからおすしをおすのにつかいます。おすと、ごはんとさかながよくくっつくんです。",
+   "en": "They're for pressing the sushi from above. Pressed, the rice and fish stick together well.",
+   "kw": "押すのに使います・押すと・くっつく"
+  },
+  {
+   "who": "A",
+   "ja": "明日、車で金沢へ行くんですが、明日のお昼に食べても大丈夫かどうか、教えていただけませんか。",
+   "kana": "あした、くるまでかなざわへいくんですが、あしたのおひるにたべてもだいじょうぶかどうか、おしえていただけませんか。",
+   "en": "I'm driving to Kanazawa tomorrow. Could you tell me whether it's OK to eat it at lunchtime tomorrow?",
+   "kw": "明日のお昼・大丈夫かどうか・教えていただけませんか"
+  },
+  {
+   "who": "B",
+   "ja": "はい、今日と明日なら大丈夫です。でも、冷蔵庫に入れると、ご飯がかたくなるので、入れないでください。",
+   "kana": "はい、きょうとあしたならだいじょうぶです。でも、れいぞうこにいれると、ごはんがかたくなるので、いれないでください。",
+   "en": "Yes, today and tomorrow are fine. But the rice goes hard in the fridge, so please don't put it in.",
+   "kw": "今日と明日なら・冷蔵庫・かたくなるので"
+  },
+  {
+   "who": "A",
+   "ja": "へえ、知りませんでした。食べるとき、どうやって切ればいいですか。",
+   "kana": "へえ、しりませんでした。たべるとき、どうやってきればいいですか。",
+   "en": "Oh, I didn't know that. How should I cut it when I eat it?",
+   "kw": "食べるとき・どうやって切れば"
+  },
+  {
+   "who": "B",
+   "ja": "箱にプラスチックのナイフが入っていますから、八つに切ってください。",
+   "kana": "はこにプラスチックのナイフがはいっていますから、やっつにきってください。",
+   "en": "There's a plastic knife in the box, so cut it into eight.",
+   "kw": "プラスチックのナイフ・八つに切って"
+  },
+  {
+   "who": "A",
+   "ja": "じゃ、宿の大家さんのために一つと、私たちのお昼ご飯に一つください。",
+   "kana": "じゃ、やどのおおやさんのためにひとつと、わたしたちのおひるごはんにひとつください。",
+   "en": "Then one for the owner of our guesthouse, and one for our lunch, please.",
+   "kw": "大家さんのために・お昼ご飯に・一つ"
+  },
+  {
+   "who": "B",
+   "ja": "ありがとうございます。一段と二段がございますが、どちらになさいますか。",
+   "kana": "ありがとうございます。いちだんとにだんがございますが、どちらになさいますか。",
+   "en": "Thank you. We have one-layer and two-layer boxes. Which would you like?",
+   "kw": "一段・二段・どちらになさいますか"
+  },
+  {
+   "who": "A",
+   "ja": "一段は何人で食べるのにちょうどいいですか。",
+   "kana": "いちだんはなんにんでたべるのにちょうどいいですか。",
+   "en": "How many people is one layer right for?",
+   "kw": "一段・何人で食べるのに・ちょうどいい"
+  },
+  {
+   "who": "B",
+   "ja": "二人か三人ぐらいですね。二段なら、四人から六人ぐらいです。",
+   "kana": "ふたりかさんにんぐらいですね。にだんなら、よにんからろくにんぐらいです。",
+   "en": "About two or three people. Two layers is for about four to six.",
+   "kw": "二人か三人・二段なら・四人から六人"
+  },
+  {
+   "who": "A",
+   "ja": "大家さんは家族が多いので、大家さんのは二段、私たちのは一段をお願いします。",
+   "kana": "おおやさんはかぞくがおおいので、おおやさんのはにだん、わたしたちのはいちだんをおねがいします。",
+   "en": "The owner has a big family, so two layers for them and one layer for us, please.",
+   "kw": "家族が多いので・大家さんのは二段・私たちのは一段"
+  },
+  {
+   "who": "B",
+   "ja": "かしこまりました。お土産のほうは、紙の袋にお入れしましょうか。",
+   "kana": "かしこまりました。おみやげのほうは、かみのふくろにおいれしましょうか。",
+   "en": "Certainly. Shall I put the gift in a paper bag?",
+   "kw": "お土産のほう・紙の袋・お入れしましょうか"
+  },
+  {
+   "who": "A",
+   "ja": "はい、お願いします。ここから富山駅まで歩いて行くのに、どのぐらいかかりますか。",
+   "kana": "はい、おねがいします。ここからとやまえきまであるいていくのに、どのぐらいかかりますか。",
+   "en": "Yes, please. How long does it take to walk from here to Toyama Station?",
+   "kw": "富山駅まで・歩いて行くのに・どのぐらいかかります"
+  },
+  {
+   "who": "B",
+   "ja": "十五分ぐらいです。市電に乗れば、五分で行けますよ。",
+   "kana": "じゅうごふんぐらいです。しでんにのれば、ごふんでいけますよ。",
+   "en": "About fifteen minutes. If you take the tram, you can get there in five.",
+   "kw": "十五分・市電に乗れば・五分"
+  },
+  {
+   "who": "A",
+   "ja": "ありがとうございます。全部でいくらですか。",
+   "kana": "ありがとうございます。ぜんぶでいくらですか。",
+   "en": "Thank you. How much is that altogether?",
+   "kw": "全部で・いくら"
+  },
+  {
+   "who": "B",
+   "ja": "二段が三千六百円、一段が千八百円で、全部で五千四百円です。",
+   "kana": "にだんがさんぜんろっぴゃくえん、いちだんがせんはっぴゃくえんで、ぜんぶでごせんよんひゃくえんです。",
+   "en": "Two layers is 3,600 yen and one layer 1,800, so 5,400 yen in all.",
+   "kw": "二段・一段・全部で五千四百円"
+  },
+  {
+   "who": "A",
+   "ja": "じゃ、カードでお願いします。",
+   "kana": "じゃ、カードでおねがいします。",
+   "en": "By card, then, please.",
+   "kw": "カードで"
+  },
+  {
+   "who": "B",
+   "ja": "ありがとうございました。またお越しくださいませ。",
+   "kana": "ありがとうございました。またおこしくださいませ。",
+   "en": "Thank you very much. Please come again.",
+   "kw": "またお越しください"
+  }
+ ],
+ "curveballs": [
+  {
+   "by": "B",
+   "en": "After line 13: the shop also sells a small size.",
+   "ja": "小さいサイズもございます。車の中で食べるのに便利ですよ。",
+   "kana": "ちいさいサイズもございます。くるまのなかでたべるのにべんりですよ。",
+   "reply_ja": "そうですか。じゃ、それを一つ見せてください。",
+   "reply_kana": "そうですか。じゃ、それをひとつみせてください。",
+   "reply_en": "Oh? Then please show me one."
+  },
+  {
+   "by": "A",
+   "en": "After line 05: ask whether the leaf can be eaten.",
+   "ja": "この笹の葉も食べられますか。",
+   "kana": "このささのはもたべられますか。",
+   "reply_ja": "いいえ、笹は食べられません。開けたら、取ってから食べてください。",
+   "reply_kana": "いいえ、ささはたべられません。あけたら、とってからたべてください。",
+   "reply_en": "No, you can't eat the leaves. When you open it, take them off before eating."
+  },
+  {
+   "by": "A",
+   "en": "After line 19: ask where you can sit and eat nearby.",
+   "ja": "この近くに、座って食べる所はありませんか。",
+   "kana": "このちかくに、すわってたべるところはありませんか。",
+   "reply_ja": "駅の北の環水公園にベンチがありますよ。運河がきれいです。",
+   "reply_kana": "えきのきたのかんすいこうえんにベンチがありますよ。うんががきれいです。",
+   "reply_en": "There are benches in Kansui Park, north of the station. The canal is lovely."
+  }
+ ],
+ "notes": [
+  {
+   "label": "Background:",
+   "text": "Masu-no-sushi (ますのすし) is Toyama's best-known ekiben and souvenir: salted, vinegared cherry salmon (sakura-masu) pressed onto rice in a round wooden box (わっぱ) lined with bamboo-grass leaves (笹), held down by two bamboo sticks and rubber bands. Dozens of family shops in the city each have their own taste. It keeps a day or two at room temperature; most shops advise against the fridge because the rice hardens. The prices in this kaiwa are only an example (one layer is often around 1,500–2,000 yen) and some shops take cash only. The city tram (市電) runs from Toyama Station; Fugan Canal Kansui Park (富岩運河環水公園) is a short walk north of the station."
+  },
+  {
+   "label": "New words:",
+   "text": "名物 めいぶつ local speciality · ます masu trout, cherry salmon · 葉っぱ はっぱ leaf · 笹 ささ bamboo grass · 包む つつむ wrap (L42) · 竹 たけ bamboo · 棒 ぼう stick · ゴム rubber band · 押す おす press · くっつく stick together · 冷蔵庫 れいぞうこ fridge · かたい hard · 一段 / 二段 いちだん / にだん one / two layers · 宿 やど guesthouse · 市電 しでん city tram · 運河 うんが canal"
+  },
+  {
+   "label": "Staff phrases to recognise:",
+   "text": "ご覧ください please have a look · ございます we have (polite) · どちらになさいますか which would you like · かしこまりました certainly · お入れしましょうか shall I put it in · またお越しくださいませ please come again"
+  },
+  {
+   "label": "Grammar (recent first):",
+   "text": "何のために / 大家さんのために (L42 ために) · 包むのに使います / 押すのに使います / 何に使う / 食べるのにちょうどいい / 歩いて行くのにどのぐらいかかります / 食べるのに便利 (L42 のに) · 教えていただけませんか (L41) · 大丈夫かどうか (L40) · かたくなるので / 家族が多いので (L39) · 悪くならないように (L36) · 乗れば / どうやって切れば / 今日と明日なら / 二段なら (L35) · 押すと / 入れると (L23) · 行くんですが (L26)"
+  },
+  {
+   "label": "Swap in:",
+   "text": "ますのすし → ぶりのすし（ぶり yellowtail）· 大家さん → ホテルの人 · 金沢 → 高岡（たかおか）· カードで → 現金で（げんきんで, in cash）"
+  }
+ ]
+}
