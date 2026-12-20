@@ -1,0 +1,253 @@
+{
+ "format": "kaiwa/1",
+ "id": "garasu-koubou-toyama",
+ "kind": "dialogue",
+ "page_title": "Garasu Koubou Kaiwa",
+ "eyebrow": "Kaiwa · N4 · ガラス工房で",
+ "title": "ガラスのコップを作る",
+ "subtitle": "Blowing a glass at a Toyama glass studio",
+ "scene": "Afternoon at a glass studio in Toyama, the city that calls itself the town of glass. A traveller has booked a short glass-blowing session with an instructor.",
+ "level": {
+  "jlpt": "N4",
+  "minna_max": 42,
+  "focus": [
+   38,
+   42
+  ]
+ },
+ "meta": "Minna L1–42, focus L38–42. Beyond L42: none.",
+ "tags": [
+  "toyama",
+  "sightseeing"
+ ],
+ "created": "2026-12-20",
+ "roles": [
+  {
+   "id": "A",
+   "ja": "参加者",
+   "en": "Participant"
+  },
+  {
+   "id": "B",
+   "ja": "先生",
+   "en": "Instructor"
+  }
+ ],
+ "lines": [
+  {
+   "who": "B",
+   "ja": "こんにちは。今日は吹きガラスを体験していただきます。初めてですか。",
+   "kana": "こんにちは。きょうはふきガラスをたいけんしていただきます。はじめてですか。",
+   "en": "Hello. Today you'll try glass-blowing. Is it your first time?",
+   "kw": "吹きガラス・体験していただきます・初めて"
+  },
+  {
+   "who": "A",
+   "ja": "はい、初めてです。富山はガラスの町だと聞いて、ぜひやってみたいと思って来ました。",
+   "kana": "はい、はじめてです。とやまはガラスのまちだときいて、ぜひやってみたいとおもってきました。",
+   "en": "Yes, it's my first time. I heard Toyama is a town of glass, so I came wanting to try.",
+   "kw": "ガラスの町・聞いて・やってみたい"
+  },
+  {
+   "who": "B",
+   "ja": "そうなんです。富山市は、ガラスの町を作るために、ガラスの学校も作ったんですよ。",
+   "kana": "そうなんです。とやましは、ガラスのまちをつくるために、ガラスのがっこうもつくったんですよ。",
+   "en": "That's right. To make it a town of glass, Toyama city even built a glass school.",
+   "kw": "ガラスの町を作るために・学校も作った"
+  },
+  {
+   "who": "B",
+   "ja": "まず、どんな物を作りたいか、決めてください。コップとお皿があります。",
+   "kana": "まず、どんなものをつくりたいか、きめてください。コップとおさらがあります。",
+   "en": "First, decide what you'd like to make. There's a glass or a plate.",
+   "kw": "どんな物を作りたいか・決めて・コップとお皿"
+  },
+  {
+   "who": "A",
+   "ja": "コップをお願いします。ビールを飲むのに使いたいんです。",
+   "kana": "コップをおねがいします。ビールをのむのにつかいたいんです。",
+   "en": "A glass, please. I want to use it for drinking beer.",
+   "kw": "コップ・ビールを飲むのに使いたい"
+  },
+  {
+   "who": "B",
+   "ja": "いいですね。色も選べますよ。この中から二つ選んでください。",
+   "kana": "いいですね。いろもえらべますよ。このなかからふたつえらんでください。",
+   "en": "Nice. You can choose the colours too. Pick two from these.",
+   "kw": "色も選べます・二つ選んで"
+  },
+  {
+   "who": "A",
+   "ja": "じゃ、海の色の青と、白をお願いします。",
+   "kana": "じゃ、うみのいろのあおと、しろをおねがいします。",
+   "en": "Then sea blue and white, please.",
+   "kw": "海の色の青・白"
+  },
+  {
+   "who": "B",
+   "ja": "わかりました。この長い棒は「吹き竿」と言って、ガラスに息を入れるのに使います。",
+   "kana": "わかりました。このながいぼうは「ふきざお」といって、ガラスにいきをいれるのにつかいます。",
+   "en": "OK. This long pole is called a blowpipe. It's for blowing air into the glass.",
+   "kw": "吹き竿・息を入れるのに使います"
+  },
+  {
+   "who": "A",
+   "ja": "あの火の中は、何度ぐらいですか。",
+   "kana": "あのひのなかは、なんどぐらいですか。",
+   "en": "How hot is it inside that furnace?",
+   "kw": "火の中・何度ぐらい"
+  },
+  {
+   "who": "B",
+   "ja": "千二百度ぐらいです。危ないですから、ガラスには絶対に触らないでください。",
+   "kana": "せんにひゃくどぐらいです。あぶないですから、ガラスにはぜったいにさわらないでください。",
+   "en": "About 1,200 degrees. It's dangerous, so never touch the glass.",
+   "kw": "千二百度・危ない・絶対に触らないで"
+  },
+  {
+   "who": "A",
+   "ja": "わかりました。これは何に使うんですか。",
+   "kana": "わかりました。これはなににつかうんですか。",
+   "en": "Understood. And what's this for?",
+   "kw": "これ・何に使う"
+  },
+  {
+   "who": "B",
+   "ja": "ガラスの形を作るのに使います。これは私がやりますから、心配しないでください。",
+   "kana": "ガラスのかたちをつくるのにつかいます。これはわたしがやりますから、しんぱいしないでください。",
+   "en": "It's for shaping the glass. I'll do that part, so don't worry.",
+   "kw": "形を作るのに使います・私がやります"
+  },
+  {
+   "who": "A",
+   "ja": "どうやって吹けばいいですか。",
+   "kana": "どうやってふけばいいですか。",
+   "en": "How should I blow?",
+   "kw": "どうやって吹けば"
+  },
+  {
+   "who": "B",
+   "ja": "ストローと反対に、ゆっくり長く吹いてください。私が竿を回しますから。",
+   "kana": "ストローとはんたいに、ゆっくりながくふいてください。わたしがさおをまわしますから。",
+   "en": "The opposite of a straw: blow slowly and for a long time. I'll turn the pipe.",
+   "kw": "ストローと反対に・ゆっくり長く・竿を回します"
+  },
+  {
+   "who": "A",
+   "ja": "……あ、ガラスが大きくなりました！",
+   "kana": "……あ、ガラスがおおきくなりました！",
+   "en": "…Oh, the glass got bigger!",
+   "kw": "ガラス・大きくなりました"
+  },
+  {
+   "who": "B",
+   "ja": "上手ですね。もう少し吹けば、ちょうどいい大きさになりますよ。",
+   "kana": "じょうずですね。もうすこしふけば、ちょうどいいおおきさになりますよ。",
+   "en": "Well done. Blow a little more and it'll be just the right size.",
+   "kw": "もう少し吹けば・ちょうどいい大きさ"
+  },
+  {
+   "who": "A",
+   "ja": "一つ作るのに、どのぐらい時間がかかりますか。",
+   "kana": "ひとつつくるのに、どのぐらいじかんがかかりますか。",
+   "en": "How long does it take to make one?",
+   "kw": "一つ作るのに・どのぐらいかかります"
+  },
+  {
+   "who": "B",
+   "ja": "十五分ぐらいです。でも、ゆっくり冷やすのに一晩かかりますから、明日取りに来てください。",
+   "kana": "じゅうごふんぐらいです。でも、ゆっくりひやすのにひとばんかかりますから、あしたとりにきてください。",
+   "en": "About fifteen minutes. But cooling it slowly takes a night, so please collect it tomorrow.",
+   "kw": "冷やすのに一晩かかります・明日取りに来て"
+  },
+  {
+   "who": "A",
+   "ja": "明日の朝、高山へ行くので、取りに来られないんですが……。",
+   "kana": "あしたのあさ、たかやまへいくので、とりにこられないんですが……。",
+   "en": "I'm going to Takayama tomorrow morning, so I can't come and get it…",
+   "kw": "高山へ行くので・取りに来られない"
+  },
+  {
+   "who": "B",
+   "ja": "それなら、送りましょうか。送るのに千円ぐらいかかりますが。",
+   "kana": "それなら、おくりましょうか。おくるのにせんえんぐらいかかりますが。",
+   "en": "In that case, shall we send it? Sending costs about 1,000 yen.",
+   "kw": "それなら・送りましょうか・送るのに千円"
+  },
+  {
+   "who": "A",
+   "ja": "お願いします。高山の宿へ送っていただけませんか。",
+   "kana": "おねがいします。たかやまのやどへおくっていただけませんか。",
+   "en": "Yes, please. Could you send it to my guesthouse in Takayama?",
+   "kw": "高山の宿・送っていただけませんか"
+  },
+  {
+   "who": "B",
+   "ja": "はい。住所をここに書いてください。",
+   "kana": "はい。じゅうしょをここにかいてください。",
+   "en": "Sure. Please write the address here.",
+   "kw": "住所・ここに書いて"
+  },
+  {
+   "who": "A",
+   "ja": "今日はありがとうございました。今度はガラスの美術館にも行ってみます。",
+   "kana": "きょうはありがとうございました。こんどはガラスのびじゅつかんにもいってみます。",
+   "en": "Thank you for today. Next time I'll go to the glass museum as well.",
+   "kw": "ありがとうございました・ガラスの美術館・行ってみます"
+  },
+  {
+   "who": "B",
+   "ja": "ぜひ。美術館の六階には、とてもきれいなガラスの庭がありますよ。",
+   "kana": "ぜひ。びじゅつかんのろっかいには、とてもきれいなガラスのにわがありますよ。",
+   "en": "Do. On the museum's sixth floor there's a beautiful glass garden.",
+   "kw": "美術館の六階・ガラスの庭"
+  }
+ ],
+ "curveballs": [
+  {
+   "by": "B",
+   "en": "After line 07: the instructor suggests a third colour.",
+   "ja": "その二つの色だと、少し暗くなるかもしれません。もう一つ明るい色を入れませんか。",
+   "kana": "そのふたつのいろだと、すこしくらくなるかもしれません。もうひとつあかるいいろをいれませんか。",
+   "reply_ja": "じゃ、黄色を少し入れてください。",
+   "reply_kana": "じゃ、きいろをすこしいれてください。",
+   "reply_en": "Then please add a little yellow."
+  },
+  {
+   "by": "A",
+   "en": "After line 15: you run out of breath.",
+   "ja": "すみません、ちょっと苦しいです。少し休んでもいいですか。",
+   "kana": "すみません、ちょっとくるしいです。すこしやすんでもいいですか。",
+   "reply_ja": "大丈夫ですよ。私が竿を回していますから、ゆっくり休んでください。",
+   "reply_kana": "だいじょうぶですよ。わたしがさおをまわしていますから、ゆっくりやすんでください。",
+   "reply_en": "No problem. I'll keep turning the pipe, so take your time."
+  },
+  {
+   "by": "B",
+   "en": "After line 21: the instructor offers to send it abroad.",
+   "ja": "高山の住所がわからなければ、ベルギーへ送ることもできますよ。",
+   "kana": "たかやまのじゅうしょがわからなければ、ベルギーへおくることもできますよ。",
+   "reply_ja": "ベルギーまで送るのに、いくらぐらいかかりますか。",
+   "reply_kana": "ベルギーまでおくるのに、いくらぐらいかかりますか。",
+   "reply_en": "How much does it cost to send it to Belgium?"
+  }
+ ],
+ "notes": [
+  {
+   "label": "Background:",
+   "text": "Toyama has been building itself up as a 'town of glass' since the 1980s: the city opened a glass art school (富山ガラス造形研究所) and the Toyama Glass Studio (富山ガラス工房), where visitors can book short glass-blowing and other workshops. Blown pieces must cool slowly overnight, so they are collected the next day or sent on for a fee. The Toyama Glass Art Museum (富山市ガラス美術館), in the Kengo Kuma building TOYAMA キラリ in the city centre, has a glass art garden by Dale Chihuly on its sixth floor. Workshop times, prices and booking rules change: check and book before you go."
+  },
+  {
+   "label": "New words:",
+   "text": "吹きガラス ふきガラス glass-blowing · 体験 たいけん hands-on experience · 選ぶ えらぶ choose · 吹き竿 ふきざお blowpipe · 息 いき breath · 絶対に ぜったいに absolutely · 触る さわる touch · 形 かたち shape · 反対 はんたい opposite · 回す まわす turn · 冷やす ひやす cool · 一晩 ひとばん one night · 住所 じゅうしょ address · 美術館 びじゅつかん art museum · 庭 にわ garden"
+  },
+  {
+   "label": "Grammar (recent first):",
+   "text": "ガラスの町を作るために (L42 ために) · 飲むのに使いたい / 息を入れるのに使います / 形を作るのに使います / 一つ作るのに / 冷やすのに一晩かかります / 送るのに千円 (L42 のに) · 体験していただきます / 送っていただけませんか (L41) · 何を作りたいか (L40) · 行くので (L39) · 吹けば / それなら / わからなければ (L35) · 取りに来られない (L27) · 行ってみます / やってみたい (L40 ～てみる)"
+  },
+  {
+   "label": "Swap in:",
+   "text": "コップ → お皿（おさら）· 青と白 → 緑と金（みどりときん）· 高山の宿 → ホテル · ビール → 日本酒（にほんしゅ）"
+  }
+ ]
+}

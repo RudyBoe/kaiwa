@@ -1,0 +1,237 @@
+{
+ "format": "kaiwa/1",
+ "id": "sakagura-takayama",
+ "kind": "dialogue",
+ "page_title": "Sakagura Takayama Kaiwa",
+ "eyebrow": "Kaiwa · N4 · 酒蔵で",
+ "title": "甘くて飲みやすいお酒",
+ "subtitle": "Tasting and buying sake at a brewery in old Takayama",
+ "scene": "Early afternoon in Takayama's old town. A green ball of cedar hangs over a brewery door. The traveller goes in to taste; the friend who is driving today will not drink.",
+ "level": {
+  "jlpt": "N4",
+  "minna_max": 44,
+  "focus": [
+   40,
+   44
+  ]
+ },
+ "meta": "Minna L1–44, focus L40–44. Beyond L44: none; staff keigo listed under Staff phrases.",
+ "tags": [
+  "hida",
+  "food",
+  "shopping"
+ ],
+ "created": "2026-12-20",
+ "roles": [
+  {
+   "id": "A",
+   "ja": "客",
+   "en": "Customer"
+  },
+  {
+   "id": "B",
+   "ja": "酒蔵の人",
+   "en": "Brewery staff"
+  }
+ ],
+ "lines": [
+  {
+   "who": "B",
+   "ja": "いらっしゃいませ。どうぞ、試飲もできますよ。",
+   "kana": "いらっしゃいませ。どうぞ、しいんもできますよ。",
+   "en": "Welcome. You can try some samples, too.",
+   "kw": "試飲もできます"
+  },
+  {
+   "who": "A",
+   "ja": "すみません、入り口の上の緑の玉は何ですか。",
+   "kana": "すみません、いりぐちのうえのみどりのたまはなんですか。",
+   "en": "Excuse me, what's the green ball above the entrance?",
+   "kw": "入り口の上・緑の玉"
+  },
+  {
+   "who": "B",
+   "ja": "杉玉です。新しいお酒ができたことを皆さんに教えるために、飾るんです。",
+   "kana": "すぎだまです。あたらしいおさけができたことをみなさんにおしえるために、かざるんです。",
+   "en": "It's a sugidama, a cedar ball. We hang it up to tell everyone the new sake is ready.",
+   "kw": "杉玉・新しいお酒ができた・教えるために飾る"
+  },
+  {
+   "who": "A",
+   "ja": "へえ、おもしろいですね。試飲してもいいですか。",
+   "kana": "へえ、おもしろいですね。しいんしてもいいですか。",
+   "en": "Oh, interesting. May I try some?",
+   "kw": "試飲してもいい"
+  },
+  {
+   "who": "B",
+   "ja": "はい、どうぞ。こちらが辛口で、こちらが甘口です。お車ですか。",
+   "kana": "はい、どうぞ。こちらがからくちで、こちらがあまくちです。おくるまですか。",
+   "en": "Of course. This one is dry and this one is sweet. Did you come by car?",
+   "kw": "辛口・甘口・お車"
+  },
+  {
+   "who": "A",
+   "ja": "はい。私は飲みますが、友だちは運転するので、飲みません。",
+   "kana": "はい。わたしはのみますが、ともだちはうんてんするので、のみません。",
+   "en": "Yes. I'll drink, but my friend is driving, so they won't.",
+   "kw": "私は飲みます・運転するので・飲みません"
+  },
+  {
+   "who": "B",
+   "ja": "では、お友だちには、お酒を造るのに使っている水をどうぞ。とてもおいしいですよ。",
+   "kana": "では、おともだちには、おさけをつくるのにつかっているみずをどうぞ。とてもおいしいですよ。",
+   "en": "Then for your friend, please try the water we use to make the sake. It's very good.",
+   "kw": "お酒を造るのに使っている水"
+  },
+  {
+   "who": "A",
+   "ja": "ありがとうございます。……あ、この辛口はちょっと強すぎます。",
+   "kana": "ありがとうございます。……あ、このからくちはちょっとつよすぎます。",
+   "en": "Thank you. …Oh, this dry one is a bit too strong for me.",
+   "kw": "辛口・強すぎます"
+  },
+  {
+   "who": "B",
+   "ja": "そうですか。じゃ、こちらの甘口はいかがですか。",
+   "kana": "そうですか。じゃ、こちらのあまくちはいかがですか。",
+   "en": "I see. Then how about this sweet one?",
+   "kw": "甘口・いかがですか"
+  },
+  {
+   "who": "A",
+   "ja": "ああ、これは甘くて、とても飲みやすいですね。",
+   "kana": "ああ、これはあまくて、とてものみやすいですね。",
+   "en": "Ah, this one's sweet and very easy to drink.",
+   "kw": "甘くて・飲みやすい"
+  },
+  {
+   "who": "B",
+   "ja": "冷やしても温めても、おいしいですよ。",
+   "kana": "ひやしてもあたためても、おいしいですよ。",
+   "en": "It's good chilled or warmed.",
+   "kw": "冷やしても温めても"
+  },
+  {
+   "who": "A",
+   "ja": "温めるときは、何度ぐらいにすればいいですか。",
+   "kana": "あたためるときは、なんどぐらいにすればいいですか。",
+   "en": "When I warm it, about how many degrees should I make it?",
+   "kw": "温めるとき・何度ぐらいにすれば"
+  },
+  {
+   "who": "B",
+   "ja": "四十度ぐらいにしてください。熱くしすぎると、香りがなくなってしまいます。",
+   "kana": "よんじゅうどぐらいにしてください。あつくしすぎると、かおりがなくなってしまいます。",
+   "en": "Make it about forty degrees. If you heat it too much, the aroma goes.",
+   "kw": "四十度ぐらいにして・熱くしすぎると・香り"
+  },
+  {
+   "who": "A",
+   "ja": "わかりました。じゃ、これにします。ベルギーまで持って帰りたいんですが。",
+   "kana": "わかりました。じゃ、これにします。ベルギーまでもってかえりたいんですが。",
+   "en": "I see. Then I'll take this one. I'd like to take it home to Belgium.",
+   "kw": "これにします・ベルギーまで持って帰りたい"
+  },
+  {
+   "who": "B",
+   "ja": "それなら、七百二十ミリのびんがいいと思います。一升びんは大きすぎて、持ちにくいですから。",
+   "kana": "それなら、ななひゃくにじゅうミリのびんがいいとおもいます。いっしょうびんはおおきすぎて、もちにくいですから。",
+   "en": "Then I'd suggest the 720 ml bottle. The 1.8-litre bottle is too big and awkward to carry.",
+   "kw": "720ミリのびん・一升びん・大きすぎて・持ちにくい"
+  },
+  {
+   "who": "A",
+   "ja": "そうですね。飛行機で割れないように、しっかり包んでいただけませんか。",
+   "kana": "そうですね。ひこうきでわれないように、しっかりつつんでいただけませんか。",
+   "en": "Good point. Could you wrap it well so it doesn't break on the plane?",
+   "kw": "割れないように・しっかり包んでいただけませんか"
+  },
+  {
+   "who": "B",
+   "ja": "かしこまりました。割れにくい箱にお入れしますね。",
+   "kana": "かしこまりました。われにくいはこにおいれしますね。",
+   "en": "Certainly. I'll put it in a box that won't break easily.",
+   "kw": "割れにくい箱・お入れします"
+  },
+  {
+   "who": "A",
+   "ja": "それから、お酒が飲めない友だちにもお土産を買いたいんですが、何がいいですか。",
+   "kana": "それから、おさけがのめないともだちにもおみやげをかいたいんですが、なにがいいですか。",
+   "en": "Also, I'd like a souvenir for a friend who can't drink alcohol. What would be good?",
+   "kw": "お酒が飲めない友だち・お土産・何がいい"
+  },
+  {
+   "who": "B",
+   "ja": "この酒まんじゅうはいかがですか。小さくて、食べやすいですよ。",
+   "kana": "このさかまんじゅうはいかがですか。ちいさくて、たべやすいですよ。",
+   "en": "How about these sake buns? They're small and easy to eat.",
+   "kw": "酒まんじゅう・小さくて・食べやすい"
+  },
+  {
+   "who": "A",
+   "ja": "じゃ、それも二つください。",
+   "kana": "じゃ、それもふたつください。",
+   "en": "Then two of those as well, please.",
+   "kw": "それも二つ"
+  },
+  {
+   "who": "B",
+   "ja": "ありがとうございます。全部で三千二百円でございます。",
+   "kana": "ありがとうございます。ぜんぶでさんぜんにひゃくえんでございます。",
+   "en": "Thank you. That's 3,200 yen altogether.",
+   "kw": "全部で三千二百円"
+  }
+ ],
+ "curveballs": [
+  {
+   "by": "B",
+   "en": "After line 05: the staff pour only a little at a time.",
+   "ja": "飲みすぎないように、少しずつ入れますね。",
+   "kana": "のみすぎないように、すこしずついれますね。",
+   "reply_ja": "はい、少しずつお願いします。",
+   "reply_kana": "はい、すこしずつおねがいします。",
+   "reply_en": "Yes, a little at a time, please."
+  },
+  {
+   "by": "A",
+   "en": "After line 10: ask whether you can mix the two.",
+   "ja": "この甘口と辛口を混ぜて飲んでもいいですか。",
+   "kana": "このあまくちとからくちをまぜてのんでもいいですか。",
+   "reply_ja": "はい、いいですよ。自分の好きな味にしてください。",
+   "reply_kana": "はい、いいですよ。じぶんのすきなあじにしてください。",
+   "reply_en": "Sure. Make it the way you like it."
+  },
+  {
+   "by": "B",
+   "en": "After line 15: the 720 ml bottle is sold out.",
+   "ja": "すみません、七百二十ミリのびんは、今日は売り切れてしまいました。小さいびんを二本にしますか。",
+   "kana": "すみません、ななひゃくにじゅうミリのびんは、きょうはうりきれてしまいました。ちいさいびんをにほんにしますか。",
+   "reply_ja": "そうですね。じゃ、小さいびんを二本にします。",
+   "reply_kana": "そうですね。じゃ、ちいさいびんをにほんにします。",
+   "reply_en": "All right. Then I'll take two small bottles."
+  }
+ ],
+ "notes": [
+  {
+   "label": "Background:",
+   "text": "Takayama's old town (三町, Sanmachi) has several sake breweries; a ball of cedar leaves (杉玉) hung over the door is green when the new season's sake is ready and turns brown as it matures. Many breweries offer tastings (試飲), some free and some for a small fee with a cup. Japan has zero tolerance for drink-driving, so the driver should not taste at all; some breweries offer their brewing water (仕込み水) instead. Sake comes in 720 ml (四合) and 1.8 litre (一升) bottles. On a flight, pack bottles in checked luggage and check the duty-free allowance for alcohol entering the EU before you buy."
+  },
+  {
+   "label": "New words:",
+   "text": "酒蔵 さかぐら sake brewery · 試飲 しいん tasting · 入り口 いりぐち entrance · 玉 たま ball · 杉 すぎ Japanese cedar · 飾る かざる hang up, decorate · 辛口 からくち dry · 甘口 あまくち sweet · 造る つくる brew · 温める あたためる warm · 香り かおり aroma · びん bottle · 一升 いっしょう 1.8 litres · 割れる われる break · 酒まんじゅう さかまんじゅう sake bun · 混ぜる まぜる mix (L42) · 売り切れる うりきれる sell out"
+  },
+  {
+   "label": "Staff phrases to recognise:",
+   "text": "いかがですか how about · かしこまりました certainly · お入れします I'll put it in · ～でございます it is (polite)"
+  },
+  {
+   "label": "Grammar (recent first):",
+   "text": "飲みやすい / 持ちにくい / 割れにくい / 食べやすい (L44 ～やすい / ～にくい) · 強すぎます / 熱くしすぎると / 大きすぎて / 飲みすぎないように (L44 ～すぎます) · 四十度ぐらいにして / 何度ぐらいにすれば / これにします / 好きな味にして / 二本にします (L44 ～く/～にします, Nにします) · 教えるために (L42) · 造るのに使っている (L42) · 包んでいただけませんか / 少しずつ (L41) · 運転するので (L39) · 割れないように (L36) · 冷やしても温めても (L25) · それなら (L35)"
+  },
+  {
+   "label": "Swap in:",
+   "text": "甘口 → 辛口 · 七百二十ミリ → 三百ミリ · 酒まんじゅう → 飛騨のりんごジュース · 友だち → 妻（つま）/ 夫（おっと）"
+  }
+ ]
+}

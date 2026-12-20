@@ -1,0 +1,233 @@
+{
+ "format": "kaiwa/1",
+ "id": "ukai-story",
+ "kind": "story",
+ "page_title": "Ukai Monogatari",
+ "eyebrow": "Story · N4 · 岐阜で",
+ "title": "鵜飼を見に行ったのに",
+ "subtitle": "I went to see cormorant fishing, but the season was over",
+ "scene": "The traveller tells a friend about a trip to Gifu to see cormorant fishing on the Nagara river, arriving just after the season had ended, and what they did instead.",
+ "level": {
+  "jlpt": "N4",
+  "minna_max": 45,
+  "focus": [
+   41,
+   45
+  ]
+ },
+ "meta": "Minna L1–45, focus L41–45. Beyond L45: none.",
+ "tags": [
+  "gifu",
+  "sightseeing"
+ ],
+ "created": "2026-12-20",
+ "roles": [
+  {
+   "id": "A",
+   "ja": "語り手",
+   "en": "Teller"
+  },
+  {
+   "id": "B",
+   "ja": "聞き手",
+   "en": "Listener"
+  }
+ ],
+ "lines": [
+  {
+   "n": "01",
+   "who": "A",
+   "ja": "岐阜へ行ったら、ぜひ長良川の鵜飼を見たいと思っていました。",
+   "kana": "ぎふへいったら、ぜひながらがわのうかいをみたいとおもっていました。",
+   "en": "I'd always thought that if I went to Gifu, I'd love to see cormorant fishing on the Nagara river.",
+   "kw": "岐阜へ行ったら・長良川の鵜飼・見たい"
+  },
+  {
+   "n": "02",
+   "who": "A",
+   "ja": "鵜飼は、鵜という鳥を使って、夜、川で鮎をとる古い漁です。",
+   "kana": "うかいは、うというとりをつかって、よる、かわであゆをとるふるいりょうです。",
+   "en": "Ukai is an old way of fishing for sweetfish on the river at night, using birds called cormorants.",
+   "kw": "鵜という鳥・夜・鮎をとる・古い漁"
+  },
+  {
+   "n": "03",
+   "who": "A",
+   "ja": "長良川の鵜飼は、千三百年以上前からあると言われています。",
+   "kana": "ながらがわのうかいは、せんさんびゃくねんいじょうまえからあるといわれています。",
+   "en": "Ukai on the Nagara is said to go back more than 1,300 years.",
+   "kw": "千三百年以上前から・言われています"
+  },
+  {
+   "n": "04",
+   "who": "A",
+   "ja": "ガイドブックで調べて、とても楽しみにしていたのに、岐阜に着いたのは十月の終わりでした。",
+   "kana": "ガイドブックでしらべて、とてもたのしみにしていたのに、ぎふについたのはじゅうがつのおわりでした。",
+   "en": "I'd read up on it and was really looking forward to it, but I only got to Gifu at the end of October.",
+   "kw": "楽しみにしていたのに・着いたのは・十月の終わり"
+  },
+  {
+   "n": "05",
+   "who": "A",
+   "ja": "鵜飼は毎年五月十一日から十月十五日までなので、もう終わっていたんです。",
+   "kana": "うかいはまいとしごがつじゅういちにちからじゅうがつじゅうごにちまでなので、もうおわっていたんです。",
+   "en": "The season runs every year from 11 May to 15 October, so it was already over.",
+   "kw": "五月十一日から十月十五日まで・もう終わっていた"
+  },
+  {
+   "n": "06",
+   "who": "A",
+   "ja": "せっかく岐阜まで来たのに、本当に残念でした。",
+   "kana": "せっかくぎふまできたのに、ほんとうにざんねんでした。",
+   "en": "I'd come all the way to Gifu, and it was a real shame.",
+   "kw": "せっかく・来たのに・残念"
+  },
+  {
+   "n": "07",
+   "who": "A",
+   "ja": "でも、ホテルの人が「鵜飼が見られない場合は、うかいミュージアムへ行ってみてください」と教えてくれました。",
+   "kana": "でも、ホテルのひとが「うかいがみられないばあいは、うかいミュージアムへいってみてください」とおしえてくれました。",
+   "en": "But the hotel staff told me, 'If you can't see the real thing, try the Ukai Museum.'",
+   "kw": "見られない場合は・ミュージアム・行ってみて"
+  },
+  {
+   "n": "08",
+   "who": "A",
+   "ja": "ミュージアムは英語の説明もあって、とてもわかりやすかったです。大きい画面で夜の鵜飼の映像も見ました。",
+   "kana": "ミュージアムはえいごのせつめいもあって、とてもわかりやすかったです。おおきいがめんでよるのうかいのえいぞうもみました。",
+   "en": "The museum had explanations in English too and was very easy to follow. I watched a film of night-time ukai on a big screen.",
+   "kw": "英語の説明・わかりやすかった・大きい画面・映像"
+  },
+  {
+   "n": "09",
+   "who": "A",
+   "ja": "鵜匠は一人で十羽ぐらいの鵜を使って、魚をとります。",
+   "kana": "うしょうはひとりでじゅうわぐらいのうをつかって、さかなをとります。",
+   "en": "A cormorant master works about ten birds on his own to catch the fish.",
+   "kw": "鵜匠・一人で十羽・使って"
+  },
+  {
+   "n": "10",
+   "who": "A",
+   "ja": "鵜の首にはひもがついているので、大きい魚は飲み込めないんです。",
+   "kana": "うのくびにはひもがついているので、おおきいさかなはのみこめないんです。",
+   "en": "There's a cord round each bird's neck, so it can't swallow the big fish.",
+   "kw": "首にひも・ついているので・飲み込めない"
+  },
+  {
+   "n": "11",
+   "who": "A",
+   "ja": "鵜匠さんたちは、鵜を家族と同じように大切に育てています。",
+   "kana": "うしょうさんたちは、うをかぞくとおなじようにたいせつにそだてています。",
+   "en": "The masters raise their birds with great care, just like family members.",
+   "kw": "家族と同じように・大切に育てている"
+  },
+  {
+   "n": "12",
+   "who": "A",
+   "ja": "ミュージアムの人に聞くと、雨で川の水が多い場合は、鵜飼は中止になると教えてくれました。",
+   "kana": "ミュージアムのひとにきくと、あめでかわのみずがおおいばあいは、うかいはちゅうしになるとおしえてくれました。",
+   "en": "When I asked the museum staff, they told me that if rain makes the river too high, the fishing is cancelled.",
+   "kw": "雨で川の水が多い場合は・中止になる"
+  },
+  {
+   "n": "13",
+   "who": "A",
+   "ja": "本物は見られなかったのに、鵜飼のことがよくわかって、もっと好きになりました。",
+   "kana": "ほんものはみられなかったのに、うかいのことがよくわかって、もっとすきになりました。",
+   "en": "Even though I couldn't see the real thing, I learned a lot about ukai and came to like it even more.",
+   "kw": "見られなかったのに・よくわかって・もっと好きに"
+  },
+  {
+   "n": "14",
+   "who": "A",
+   "ja": "今度はちゃんと五月から十月の間に来て、舟から本物の鵜飼を見るつもりです。",
+   "kana": "こんどはちゃんとごがつからじゅうがつのあいだにきて、ふねからほんもののうかいをみるつもりです。",
+   "en": "Next time I'll make sure to come between May and October and watch the real thing from a boat.",
+   "kw": "ちゃんと・五月から十月の間・舟から見るつもり"
+  }
+ ],
+ "questions": [
+  {
+   "by": "B",
+   "ja": "鵜飼は何をとる漁ですか。",
+   "kana": "うかいはなにをとるりょうですか。",
+   "en": "What does ukai catch?",
+   "answer": "02"
+  },
+  {
+   "by": "B",
+   "ja": "長良川の鵜飼には、どのぐらいの歴史がありますか。",
+   "kana": "ながらがわのうかいには、どのぐらいのれきしがありますか。",
+   "en": "How old is ukai on the Nagara?",
+   "answer": "03"
+  },
+  {
+   "by": "B",
+   "ja": "岐阜に着いたのはいつでしたか。",
+   "kana": "ぎふについたのはいつでしたか。",
+   "en": "When did you arrive in Gifu?",
+   "answer": "04"
+  },
+  {
+   "by": "B",
+   "ja": "鵜飼はいつからいつまでですか。",
+   "kana": "うかいはいつからいつまでですか。",
+   "en": "When does the ukai season run?",
+   "answer": "05"
+  },
+  {
+   "by": "B",
+   "ja": "ホテルの人は何と言いましたか。",
+   "kana": "ホテルのひとはなんといいましたか。",
+   "en": "What did the hotel staff say?",
+   "answer": "07"
+  },
+  {
+   "by": "B",
+   "ja": "ミュージアムはどうでしたか。",
+   "kana": "ミュージアムはどうでしたか。",
+   "en": "What was the museum like?",
+   "answer": "08"
+  },
+  {
+   "by": "B",
+   "ja": "鵜はどうして大きい魚を飲み込めないんですか。",
+   "kana": "うはどうしておおきいさかなをのみこめないんですか。",
+   "en": "Why can't the birds swallow the big fish?",
+   "answer": "10"
+  },
+  {
+   "by": "B",
+   "ja": "どんな場合に鵜飼は中止になりますか。",
+   "kana": "どんなばあいにうかいはちゅうしになりますか。",
+   "en": "When is the fishing cancelled?",
+   "answer": "12"
+  },
+  {
+   "by": "B",
+   "ja": "今度はどうするつもりですか。",
+   "kana": "こんどはどうするつもりですか。",
+   "en": "What do you plan to do next time?",
+   "answer": "14"
+  }
+ ],
+ "notes": [
+  {
+   "label": "Background:",
+   "text": "Cormorant fishing (鵜飼) on the Nagara river in Gifu city has a history of over 1,300 years. The season runs every year from 11 May to 15 October, at night from boats lit by fire baskets; it stops on the night of the harvest moon and when the river is high after rain. The masters (鵜匠) hold an official title from the Imperial Household Agency and keep their birds at home. Each bird wears a cord round its neck so it can swallow small fish but not big ones. The Nagara River Ukai Museum (長良川うかいミュージアム) beside the river explains it all with films and English text, and is open outside the season too. Dates, sailing times and museum closing days change: check before you go."
+  },
+  {
+   "label": "New words:",
+   "text": "鵜飼 うかい cormorant fishing · 鵜 う cormorant · 鮎 あゆ sweetfish · 漁 りょう fishing · 楽しみにする たのしみにする look forward to (L45) · せっかく all the way, specially · 残念 ざんねん a pity · 場合 ばあい case (L45) · 画面 がめん screen · 映像 えいぞう film, footage · 鵜匠 うしょう cormorant master · ～羽 ～わ counter for birds · 首 くび neck · ひも cord · 飲み込む のみこむ swallow · 育てる そだてる raise · 中止 ちゅうし cancellation (L45) · 本物 ほんもの the real thing · ちゃんと properly (L45)"
+  },
+  {
+   "label": "Grammar (recent first):",
+   "text": "楽しみにしていたのに / 来たのに / 見られなかったのに (L45 ～のに) · 見られない場合は / 水が多い場合は / どんな場合に (L45 ～場合は) · わかりやすかった (L44) · 着いたのは (L38) · 終わりまでなので / ついているので (L39) · 行ってみて (L40) · 言われています (L37) · 行ったら (L25) · 聞くと (L23) · 見るつもり (L31)"
+  },
+  {
+   "label": "Swap in:",
+   "text": "長良川 → 関（せき, Oze ukai in Seki city）· 十月の終わり → 十一月 · ミュージアム → 鵜匠の家（うしょうのいえ）· 舟から → 川のそばから"
+  }
+ ]
+}

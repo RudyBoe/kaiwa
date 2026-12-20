@@ -1,0 +1,240 @@
+{
+ "format": "kaiwa/1",
+ "id": "jishin-ie-hida",
+ "kind": "dialogue",
+ "page_title": "Moshimo no Toki Kaiwa",
+ "eyebrow": "Kaiwa · N4 · 高山の家で",
+ "title": "地震の場合は",
+ "subtitle": "What to do in an emergency: the host's briefing at a rental house in Takayama",
+ "scene": "Evening in a rented house on the edge of Takayama in winter. Before leaving, the host goes through what to do in an earthquake, a fire, a power cut or heavy snow.",
+ "level": {
+  "jlpt": "N4",
+  "minna_max": 45,
+  "focus": [
+   41,
+   45
+  ]
+ },
+ "meta": "Minna L1–45, focus L41–45. Beyond L45: none.",
+ "tags": [
+  "hida",
+  "stay",
+  "winter"
+ ],
+ "created": "2026-12-20",
+ "roles": [
+  {
+   "id": "A",
+   "ja": "客",
+   "en": "Guest"
+  },
+  {
+   "id": "B",
+   "ja": "大家さん",
+   "en": "Host"
+  }
+ ],
+ "lines": [
+  {
+   "who": "B",
+   "ja": "最後に、もしもの時のことを説明しますね。",
+   "kana": "さいごに、もしものときのことをせつめいしますね。",
+   "en": "Lastly, let me explain what to do if something happens.",
+   "kw": "最後に・もしもの時・説明します"
+  },
+  {
+   "who": "A",
+   "ja": "はい、お願いします。日本は地震が多いので、ちょっと心配なんです。",
+   "kana": "はい、おねがいします。にほんはじしんがおおいので、ちょっとしんぱいなんです。",
+   "en": "Yes, please. There are a lot of earthquakes in Japan, so I'm a bit worried.",
+   "kw": "地震が多いので・心配"
+  },
+  {
+   "who": "B",
+   "ja": "地震の場合は、まず机の下に入って、頭を守ってください。",
+   "kana": "じしんのばあいは、まずつくえのしたにはいって、あたまをまもってください。",
+   "en": "In an earthquake, first get under the table and protect your head.",
+   "kw": "地震の場合は・机の下・頭を守って"
+  },
+  {
+   "who": "A",
+   "ja": "揺れが止まったら、すぐ外に出たほうがいいですか。",
+   "kana": "ゆれがとまったら、すぐそとにでたほうがいいですか。",
+   "en": "When the shaking stops, should I go outside right away?",
+   "kw": "揺れが止まったら・外に出たほうがいい"
+  },
+  {
+   "who": "B",
+   "ja": "慌てて外に出ないでください。揺れが止まってから、火を消して、ドアを開けておいてください。",
+   "kana": "あわててそとにでないでください。ゆれがとまってから、ひをけして、ドアをあけておいてください。",
+   "en": "Don't rush outside. Once it stops, turn off any flame and leave the door open.",
+   "kw": "慌てて出ないで・火を消して・ドアを開けておいて"
+  },
+  {
+   "who": "A",
+   "ja": "避難する場合は、どこへ行けばいいですか。",
+   "kana": "ひなんするばあいは、どこへいけばいいですか。",
+   "en": "If we have to evacuate, where should we go?",
+   "kw": "避難する場合は・どこへ行けば"
+  },
+  {
+   "who": "B",
+   "ja": "この地図を見てください。近くの小学校が避難所です。歩いて五分ぐらいです。",
+   "kana": "このちずをみてください。ちかくのしょうがっこうがひなんじょです。あるいてごふんぐらいです。",
+   "en": "Look at this map. The primary school nearby is the evacuation centre, about five minutes on foot.",
+   "kw": "地図・小学校・避難所・五分"
+  },
+  {
+   "who": "A",
+   "ja": "わかりました。火事の場合は、何番に電話すればいいですか。",
+   "kana": "わかりました。かじのばあいは、なんばんにでんわすればいいですか。",
+   "en": "I see. In case of fire, what number should I call?",
+   "kw": "火事の場合は・何番に電話すれば"
+  },
+  {
+   "who": "B",
+   "ja": "百十九番です。英語でも大丈夫ですよ。",
+   "kana": "ひゃくじゅうきゅうばんです。えいごでもだいじょうぶですよ。",
+   "en": "119. English is fine, too.",
+   "kw": "百十九番・英語でも"
+  },
+  {
+   "who": "A",
+   "ja": "それから、冬は雪がたくさん降るんですよね。",
+   "kana": "それから、ふゆはゆきがたくさんふるんですよね。",
+   "en": "And it snows a lot here in winter, doesn't it?",
+   "kw": "冬は雪がたくさん"
+  },
+  {
+   "who": "B",
+   "ja": "ええ。大雪で停電した場合は、この懐中電灯を使ってください。",
+   "kana": "ええ。おおゆきでていでんしたばあいは、このかいちゅうでんとうをつかってください。",
+   "en": "Yes. If heavy snow cuts the power, use this torch.",
+   "kw": "大雪で停電した場合は・懐中電灯"
+  },
+  {
+   "who": "A",
+   "ja": "停電のときも、ストーブは使えますか。",
+   "kana": "ていでんのときも、ストーブはつかえますか。",
+   "en": "Can we still use the heater in a power cut?",
+   "kw": "停電のとき・ストーブ・使えます"
+  },
+  {
+   "who": "B",
+   "ja": "このストーブは電気が要るので、停電の場合は使えません。押し入れの毛布を使ってください。",
+   "kana": "このストーブはでんきがいるので、ていでんのばあいはつかえません。おしいれのもうふをつかってください。",
+   "en": "This heater needs electricity, so it won't work in a power cut. Use the blankets in the cupboard.",
+   "kw": "電気が要るので・使えません・押し入れの毛布"
+  },
+  {
+   "who": "A",
+   "ja": "そうですか。あのう、実は、さっき台所の電気をつけたのに、つかなかったんですが……。",
+   "kana": "そうですか。あのう、じつは、さっきだいどころのでんきをつけたのに、つかなかったんですが……。",
+   "en": "I see. Um, actually, I switched on the kitchen light earlier, but it didn't come on…",
+   "kw": "電気をつけたのに・つかなかった"
+  },
+  {
+   "who": "B",
+   "ja": "あ、電球が切れているかもしれません。先週替えたのに、おかしいですね。すぐ替えます。",
+   "kana": "あ、でんきゅうがきれているかもしれません。せんしゅうかえたのに、おかしいですね。すぐかえます。",
+   "en": "Ah, the bulb may have gone. I only changed it last week, how odd. I'll change it right away.",
+   "kw": "電球が切れている・先週替えたのに・すぐ替えます"
+  },
+  {
+   "who": "A",
+   "ja": "ありがとうございます。それから、玄関の雪かきは私がしたほうがいいですか。",
+   "kana": "ありがとうございます。それから、げんかんのゆきかきはわたしがしたほうがいいですか。",
+   "en": "Thank you. And should I clear the snow by the entrance?",
+   "kw": "玄関の雪かき・したほうがいい"
+  },
+  {
+   "who": "B",
+   "ja": "朝、雪が三十センチ以上積もった場合は、玄関の前だけお願いできますか。このスコップは雪かきをするのに使います。",
+   "kana": "あさ、ゆきがさんじゅっセンチいじょうつもったばあいは、げんかんのまえだけおねがいできますか。このスコップはゆきかきをするのにつかいます。",
+   "en": "If more than thirty centimetres has fallen by morning, could you do just the front of the entrance? This shovel is for clearing snow.",
+   "kw": "三十センチ以上積もった場合は・玄関の前だけ・雪かきをするのに"
+  },
+  {
+   "who": "A",
+   "ja": "はい、やってみます。屋根の雪は大丈夫ですか。",
+   "kana": "はい、やってみます。やねのゆきはだいじょうぶですか。",
+   "en": "OK, I'll give it a try. What about the snow on the roof?",
+   "kw": "やってみます・屋根の雪"
+  },
+  {
+   "who": "B",
+   "ja": "屋根は危ないですから、絶対に上がらないでください。屋根から雪が落ちる場合もありますから、家の周りを歩くときは気をつけてくださいね。",
+   "kana": "やねはあぶないですから、ぜったいにあがらないでください。やねからゆきがおちるばあいもありますから、いえのまわりをあるくときはきをつけてくださいね。",
+   "en": "The roof is dangerous, so never climb up. Snow sometimes slides off the roof, so take care when you walk round the house.",
+   "kw": "絶対に上がらないで・雪が落ちる場合もあります・気をつけて"
+  },
+  {
+   "who": "A",
+   "ja": "わかりました。いろいろ教えていただいて、安心しました。",
+   "kana": "わかりました。いろいろおしえていただいて、あんしんしました。",
+   "en": "Understood. Thank you for explaining everything; I feel much better.",
+   "kw": "教えていただいて・安心しました"
+  },
+  {
+   "who": "B",
+   "ja": "何か困った場合は、いつでもこの番号に電話してください。",
+   "kana": "なにかこまったばあいは、いつでもこのばんごうにでんわしてください。",
+   "en": "If you have any trouble, call this number any time.",
+   "kw": "困った場合は・いつでも・この番号"
+  },
+  {
+   "who": "A",
+   "ja": "はい。じゃ、おやすみなさい。",
+   "kana": "はい。じゃ、おやすみなさい。",
+   "en": "OK. Good night, then.",
+   "kw": "おやすみなさい"
+  }
+ ],
+ "curveballs": [
+  {
+   "by": "B",
+   "en": "After line 09: the host gives you a card with the address.",
+   "ja": "日本語がうまく話せない場合は、この紙を見せてください。家の住所が書いてあります。",
+   "kana": "にほんごがうまくはなせないばあいは、このかみをみせてください。いえのじゅうしょがかいてあります。",
+   "reply_ja": "ありがとうございます。財布に入れておきます。",
+   "reply_kana": "ありがとうございます。さいふにいれておきます。",
+   "reply_en": "Thank you. I'll keep it in my wallet."
+  },
+  {
+   "by": "A",
+   "en": "After line 13: ask whether hot water still works in a power cut.",
+   "ja": "停電の場合、お風呂のお湯は出ますか。",
+   "kana": "ていでんのばあい、おふろのおゆはでますか。",
+   "reply_ja": "いいえ、ガスでも、電気がないとお湯は出ないんです。水は出ますよ。",
+   "reply_kana": "いいえ、ガスでも、でんきがないとおゆはでないんです。みずはでますよ。",
+   "reply_en": "No, even with gas, there's no hot water without electricity. Cold water still runs."
+  },
+  {
+   "by": "B",
+   "en": "After line 21: the host remembers the rubbish days.",
+   "ja": "あ、言い忘れましたが、大雪の場合は、ごみの日が中止になることもあります。",
+   "kana": "あ、いいわすれましたが、おおゆきのばあいは、ごみのひがちゅうしになることもあります。",
+   "reply_ja": "そうですか。中止の場合は、ごみを家に置いておけばいいですか。",
+   "reply_kana": "そうですか。ちゅうしのばあいは、ごみをいえにおいておけばいいですか。",
+   "reply_en": "I see. If it's cancelled, should I just keep the rubbish in the house?"
+  }
+ ],
+ "notes": [
+  {
+   "label": "Background:",
+   "text": "Standard earthquake advice in Japan: get under a sturdy table and protect your head, don't rush outside while it shakes, then turn off any flame and open the door so it can't jam. Each area has designated evacuation sites (避難所), often a school; hosts usually leave a map. Dial 119 for fire and ambulance and 110 for police; many areas offer interpretation in English. In Hida, heavy snow can cause power cuts, and most fan heaters (石油ファンヒーター) and modern gas water heaters need electricity. Snow sliding off roofs (落雪) injures people every winter: keep away from the eaves. The Japan Tourism Agency's Safety tips app gives alerts in English."
+  },
+  {
+   "label": "New words:",
+   "text": "もしもの時 もしものとき in an emergency · 説明 せつめい explanation · 地震 じしん earthquake · 守る まもる protect · 揺れ ゆれ shaking · 慌てる あわてる rush, panic · 避難 ひなん evacuation · 避難所 ひなんじょ evacuation centre · 火事 かじ fire · 停電 ていでん power cut · 懐中電灯 かいちゅうでんとう torch · 毛布 もうふ blanket · 押し入れ おしいれ cupboard · 電球 でんきゅう light bulb · 替える かえる replace · 雪かき ゆきかき clearing snow · 積もる つもる pile up · スコップ shovel · 屋根 やね roof · 安心 あんしん relief"
+  },
+  {
+   "label": "Grammar (recent first):",
+   "text": "地震の場合は / 避難する場合は / 火事の場合は / 停電した場合は / 積もった場合は / 落ちる場合もあります / 困った場合は (L45 ～場合は) · つけたのに / 替えたのに (L45 ～のに) · 雪かきをするのに使います (L42) · 教えていただいて (L41) · 切れている (L43) · やってみます (L40) · 多いので / 要るので (L39) · 開けておいて / 置いておけば (L30) · 止まったら (L25) · 出たほうがいい (L32) · 切れているかもしれません (L32)"
+  },
+  {
+   "label": "Swap in:",
+   "text": "小学校 → 公民館（こうみんかん, community hall）· 三十センチ → 二十センチ · 台所 → トイレ · 毛布 → カイロ（heat pack）"
+  }
+ ]
+}

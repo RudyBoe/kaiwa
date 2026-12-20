@@ -1,0 +1,240 @@
+{
+ "format": "kaiwa/1",
+ "id": "ie-checkin-gifu",
+ "kind": "dialogue",
+ "page_title": "Gujo Ie Kaiwa",
+ "eyebrow": "Kaiwa · N4 · 郡上八幡で",
+ "title": "大家さんに家を案内していただく",
+ "subtitle": "Checking in at a rented townhouse in Gujō-Hachiman",
+ "scene": "Mid-afternoon in Gujō-Hachiman, Gifu. The traveller arrives at an old rented townhouse; the owner, an older woman who lives next door, hands over the key and shows them round.",
+ "level": {
+  "jlpt": "N4",
+  "minna_max": 41,
+  "focus": [
+   37,
+   41
+  ]
+ },
+ "meta": "Minna L1–41, focus L37–41. Beyond L41: none.",
+ "tags": [
+  "gifu",
+  "stay",
+  "people"
+ ],
+ "created": "2026-12-20",
+ "roles": [
+  {
+   "id": "A",
+   "ja": "客",
+   "en": "Guest"
+  },
+  {
+   "id": "B",
+   "ja": "大家さん",
+   "en": "Owner"
+  }
+ ],
+ "lines": [
+  {
+   "who": "B",
+   "ja": "いらっしゃい。遠い所から、よく来てくださいましたね。",
+   "kana": "いらっしゃい。とおいところから、よくきてくださいましたね。",
+   "en": "Welcome. Thank you for coming all this way.",
+   "kw": "遠い所から・来てくださいました"
+  },
+  {
+   "who": "A",
+   "ja": "はじめまして、ルディです。今日から三日間、お世話になります。",
+   "kana": "はじめまして、ルディです。きょうからみっかかん、おせわになります。",
+   "en": "Nice to meet you, I'm Rudy. Thank you for having me for the next three days.",
+   "kw": "三日間・お世話になります"
+  },
+  {
+   "who": "B",
+   "ja": "駅から迷いませんでしたか。",
+   "kana": "えきからまよいませんでしたか。",
+   "en": "Did you find your way from the station all right?",
+   "kw": "駅から・迷う"
+  },
+  {
+   "who": "A",
+   "ja": "駅で観光案内所の人が地図をくださったので、すぐわかりました。",
+   "kana": "えきでかんこうあんないじょのひとがちずをくださったので、すぐわかりました。",
+   "en": "The person at the tourist office gave me a map, so I found it straight away.",
+   "kw": "案内所の人・地図をくださった・すぐ"
+  },
+  {
+   "who": "B",
+   "ja": "それはよかった。じゃ、家の中を案内しますね。",
+   "kana": "それはよかった。じゃ、いえのなかをあんないしますね。",
+   "en": "Good. Then let me show you round the house.",
+   "kw": "家の中・案内します"
+  },
+  {
+   "who": "A",
+   "ja": "あ、その前に、これはベルギーのチョコレートです。ご家族でどうぞ。",
+   "kana": "あ、そのまえに、これはベルギーのチョコレートです。ごかぞくでどうぞ。",
+   "en": "Oh, before that: this is Belgian chocolate. For your family.",
+   "kw": "ベルギーのチョコレート・ご家族で"
+  },
+  {
+   "who": "B",
+   "ja": "まあ、ありがとうございます。孫が喜びます。ここが台所です。",
+   "kana": "まあ、ありがとうございます。まごがよろこびます。ここがだいどころです。",
+   "en": "Oh, thank you. My grandchildren will love it. This is the kitchen.",
+   "kw": "孫・喜びます・台所"
+  },
+  {
+   "who": "B",
+   "ja": "これは私が畑で作った野菜です。よかったら、使ってください。",
+   "kana": "これはわたしがはたけでつくったやさいです。よかったら、つかってください。",
+   "en": "These are vegetables I grew in my field. Please use them if you like.",
+   "kw": "畑で作った野菜・よかったら"
+  },
+  {
+   "who": "A",
+   "ja": "えっ、いただいてもいいんですか。ありがとうございます。",
+   "kana": "えっ、いただいてもいいんですか。ありがとうございます。",
+   "en": "Really, may I have them? Thank you.",
+   "kw": "いただいてもいい"
+  },
+  {
+   "who": "A",
+   "ja": "すみません、お風呂の使い方を教えていただけませんか。",
+   "kana": "すみません、おふろのつかいかたをおしえていただけませんか。",
+   "en": "Sorry, could you show me how to use the bath?",
+   "kw": "お風呂の使い方・教えていただけませんか"
+  },
+  {
+   "who": "B",
+   "ja": "このボタンを押すと、お湯が出ます。温度は四十度ぐらいがいいですよ。",
+   "kana": "このボタンをおすと、おゆがでます。おんどはよんじゅうどぐらいがいいですよ。",
+   "en": "Press this button and hot water comes out. About forty degrees is nice.",
+   "kw": "ボタンを押すと・お湯・温度・四十度"
+  },
+  {
+   "who": "A",
+   "ja": "夜は寒いですか。暖房はどうやってつけますか。",
+   "kana": "よるはさむいですか。だんぼうはどうやってつけますか。",
+   "en": "Is it cold at night? How do I turn the heating on?",
+   "kw": "夜は寒い・暖房・つけます"
+  },
+  {
+   "who": "B",
+   "ja": "このリモコンでつけてください。寝るときは消してくださいね。",
+   "kana": "このリモコンでつけてください。ねるときはけしてくださいね。",
+   "en": "Turn it on with this remote. Please switch it off when you go to bed.",
+   "kw": "リモコン・寝るとき・消して"
+  },
+  {
+   "who": "A",
+   "ja": "あ、猫がいますね。かわいい！",
+   "kana": "あ、ねこがいますね。かわいい！",
+   "en": "Oh, there's a cat. So cute!",
+   "kw": "猫・かわいい"
+  },
+  {
+   "who": "B",
+   "ja": "私の猫のタマです。この家が好きで、毎日遊びに来るんです。",
+   "kana": "わたしのねこのタマです。このいえがすきで、まいにちあそびにくるんです。",
+   "en": "That's my cat, Tama. She loves this house and comes over to play every day.",
+   "kw": "タマ・この家が好きで・遊びに来る"
+  },
+  {
+   "who": "A",
+   "ja": "私がえさをやってもいいですか。",
+   "kana": "わたしがえさをやってもいいですか。",
+   "en": "May I feed her?",
+   "kw": "えさをやってもいい"
+  },
+  {
+   "who": "B",
+   "ja": "ええ。このえさを朝に少しやってください。",
+   "kana": "ええ。このえさをあさにすこしやってください。",
+   "en": "Yes. Give her a little of this food in the morning.",
+   "kw": "このえさ・朝に少し・やって"
+  },
+  {
+   "who": "A",
+   "ja": "はい。それから、明日の朝、郡上八幡城へ行きたいんですが、道を教えていただけませんか。",
+   "kana": "はい。それから、あしたのあさ、ぐじょうはちまんじょうへいきたいんですが、みちをおしえていただけませんか。",
+   "en": "Sure. Also, I'd like to go to Gujō Hachiman Castle tomorrow morning. Could you tell me the way?",
+   "kw": "郡上八幡城・行きたい・道を教えていただけませんか"
+  },
+  {
+   "who": "B",
+   "ja": "歩いて二十分ぐらいです。明日は私も町へ行くので、途中まで一緒に行きましょうか。",
+   "kana": "あるいてにじゅっぷんぐらいです。あしたはわたしもまちへいくので、とちゅうまでいっしょにいきましょうか。",
+   "en": "About twenty minutes on foot. I'm going into town tomorrow too, so shall I walk part of the way with you?",
+   "kw": "歩いて二十分・行くので・途中まで一緒に"
+  },
+  {
+   "who": "A",
+   "ja": "親切にしていただいて、本当にありがとうございます。",
+   "kana": "しんせつにしていただいて、ほんとうにありがとうございます。",
+   "en": "You're so kind to me. Thank you very much.",
+   "kw": "親切にしていただいて"
+  },
+  {
+   "who": "B",
+   "ja": "いいえ。何かあったら、いつでも隣に来てくださいね。",
+   "kana": "いいえ。なにかあったら、いつでもとなりにきてくださいね。",
+   "en": "Not at all. If anything comes up, come next door any time.",
+   "kw": "何かあったら・いつでも・隣に来て"
+  },
+  {
+   "who": "A",
+   "ja": "はい。じゃ、明日の朝八時に、よろしくお願いします。",
+   "kana": "はい。じゃ、あしたのあさはちじに、よろしくおねがいします。",
+   "en": "OK. Then see you tomorrow at eight. Thank you.",
+   "kw": "明日の朝八時・よろしく"
+  }
+ ],
+ "curveballs": [
+  {
+   "by": "B",
+   "en": "After line 13: the owner asks you a small favour.",
+   "ja": "もしよかったら、朝、玄関の花に水をやっていただけませんか。",
+   "kana": "もしよかったら、あさ、げんかんのはなにみずをやっていただけませんか。",
+   "reply_ja": "いいですよ。どのぐらいやればいいですか。",
+   "reply_kana": "いいですよ。どのぐらいやればいいですか。",
+   "reply_en": "Of course. How much should I give them?"
+  },
+  {
+   "by": "A",
+   "en": "After line 09: ask to borrow a bicycle.",
+   "ja": "すみません、自転車を貸していただけませんか。",
+   "kana": "すみません、じてんしゃをかしていただけませんか。",
+   "reply_ja": "いいですよ。古いですけど、どうぞ使ってください。",
+   "reply_kana": "いいですよ。ふるいですけど、どうぞつかってください。",
+   "reply_en": "Sure. It's old, but please use it."
+  },
+  {
+   "by": "B",
+   "en": "After line 20: the owner offers to make you breakfast.",
+   "ja": "あ、そうだ。明日の朝ご飯に、おにぎりを作ってあげましょうか。",
+   "kana": "あ、そうだ。あしたのあさごはんに、おにぎりをつくってあげましょうか。",
+   "reply_ja": "えっ、いいんですか。作っていただけたら、うれしいです。",
+   "reply_kana": "えっ、いいんですか。つくっていただけたら、うれしいです。",
+   "reply_en": "Really? I'd be very happy if you could."
+  }
+ ],
+ "notes": [
+  {
+   "label": "Background:",
+   "text": "Gujō-Hachiman (郡上八幡) in central Gifu is an old castle town of canals and spring water, known for the Gujō Odori dance that runs on many summer nights (roughly mid-July to early September). Several old townhouses (町家) are rented out whole, often with the owner living close by. A small gift from home at check-in is a common courtesy. The castle stands on a hill above the town; walking up from the centre takes roughly 20 minutes. Opening hours and the dance calendar change by year: check before you go."
+  },
+  {
+   "label": "New words:",
+   "text": "大家 おおや owner, landlord · 世話 せわ care (お世話になります) · 観光案内所 かんこうあんないじょ tourist office · 孫 まご grandchild · 畑 はたけ field, vegetable plot · 温度 おんど temperature · 暖房 だんぼう heating · リモコン remote control · えさ animal food · 途中 とちゅう part of the way · 郡上八幡城 ぐじょうはちまんじょう Gujō Hachiman Castle · 玄関 げんかん entrance"
+  },
+  {
+   "label": "Grammar (recent first):",
+   "text": "来てくださいました / 地図をくださった / いただいてもいい / 教えていただけませんか / 親切にしていただいて / えさをやって / えさをやってもいい / 水をやっていただけませんか (L41) · 好きで (cause て, L39) · 行くので / くださったので (L39) · 作った野菜 (L22) · 何かあったら / よかったら (L25) · 押すと (L23) · 行きたいんですが (L26) · 作ってあげましょうか (L24)"
+  },
+  {
+   "label": "Swap in:",
+   "text": "チョコレート → クッキー · 猫 → 犬（いぬ）· 郡上八幡城 → 宗祇水（そうぎすい, a famous spring）· 野菜 → 果物（くだもの）"
+  }
+ ]
+}
